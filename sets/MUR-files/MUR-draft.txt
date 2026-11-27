@@ -1,0 +1,3051 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Flanking Hunter",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Lizard Warrior",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/0.png"
+			}
+		},
+		{
+			"name": "Emboldened Adherent",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Lizard Warrior",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/1.png"
+			}
+		},
+		{
+			"name": "Philosoraptor",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/2.png"
+			}
+		},
+		{
+			"name": "Saurid Balmhealer",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Lizard Cleric",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/3.png"
+			}
+		},
+		{
+			"name": "Renounced Scarwitch",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Insect Advisor",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/4.png"
+			}
+		},
+		{
+			"name": "Saurid Vanguard",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Lizard Scout",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/5.png"
+			}
+		},
+		{
+			"name": "Pillarfield Saurus",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/6.png"
+			}
+		},
+		{
+			"name": "Saurid Feastmaster",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Lizard Elder",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/7.png"
+			}
+		},
+		{
+			"name": "Protective Carnivore",
+			"rarity": "common",
+			"mana_cost": "{5}{W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/8.png"
+			}
+		},
+		{
+			"name": "Veteran's Dive",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/9.png"
+			}
+		},
+		{
+			"name": "Don't Be a Hero",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/10.png"
+			}
+		},
+		{
+			"name": "Arrant Disbelief",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/11.png"
+			}
+		},
+		{
+			"name": "Rallied Ambush",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/12.png"
+			}
+		},
+		{
+			"name": "Group Tactics",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/13.png"
+			}
+		},
+		{
+			"name": "Night Watch",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/14.png"
+			}
+		},
+		{
+			"name": "Dire Trilobyte",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/15.png"
+			}
+		},
+		{
+			"name": "Cautious Pteradon",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/16.png"
+			}
+		},
+		{
+			"name": "Cephalid Vanguard",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Cephalid Scout",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/17.png"
+			}
+		},
+		{
+			"name": "Cephalid Navigator",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cephalid Scout",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/18.png"
+			}
+		},
+		{
+			"name": "Fast-Learning Squid",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cephalid Mystic",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/19.png"
+			}
+		},
+		{
+			"name": "Placid Plesiosaur",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/20.png"
+			}
+		},
+		{
+			"name": "Messenger Squid",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Cephalid Mystic",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/21.png"
+			}
+		},
+		{
+			"name": "Tamed Megalodon",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Dinosaur Fish",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/22.png"
+			}
+		},
+		{
+			"name": "Leaping Liopleurodon",
+			"rarity": "common",
+			"mana_cost": "{5}{U}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/23.png"
+			}
+		},
+		{
+			"name": "Fluster",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/24.png"
+			}
+		},
+		{
+			"name": "Essence Scatter",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/25.png"
+			}
+		},
+		{
+			"name": "Tidal Change",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/26.png"
+			}
+		},
+		{
+			"name": "Read the Skies",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/27.png"
+			}
+		},
+		{
+			"name": "Exhaust",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/28.png"
+			}
+		},
+		{
+			"name": "Sudden Riptide",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Sorcery",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/29.png"
+			}
+		},
+		{
+			"name": "Adaptive Learning",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Sorcery",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/30.png"
+			}
+		},
+		{
+			"name": "Adversarial Wisdom",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/31.png"
+			}
+		},
+		{
+			"name": "Mystic Trough",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/32.png"
+			}
+		},
+		{
+			"name": "Mosquito Hexwright",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/33.png"
+			}
+		},
+		{
+			"name": "Starved Dimorphodon",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/34.png"
+			}
+		},
+		{
+			"name": "Organ Donor",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/35.png"
+			}
+		},
+		{
+			"name": "Carrionfiend Parasite",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/36.png"
+			}
+		},
+		{
+			"name": "Rabid Spinosaur",
+			"rarity": "common",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/37.png"
+			}
+		},
+		{
+			"name": "Blood Funneler",
+			"rarity": "common",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/38.png"
+			}
+		},
+		{
+			"name": "Game-Trail Stalker",
+			"rarity": "common",
+			"mana_cost": "{5}{B}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/39.png"
+			}
+		},
+		{
+			"name": "Acidic Reprisal",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/40.png"
+			}
+		},
+		{
+			"name": "Stay Buried",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Instant",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/41.png"
+			}
+		},
+		{
+			"name": "Digest",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Instant",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/42.png"
+			}
+		},
+		{
+			"name": "Memories in the Blood",
+			"rarity": "common",
+			"mana_cost": "{X}{B}",
+			"type": "Sorcery",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/43.png"
+			}
+		},
+		{
+			"name": "Corpse Exchange",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/44.png"
+			}
+		},
+		{
+			"name": "Master's Gift",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/45.png"
+			}
+		},
+		{
+			"name": "Poisoned Flesh",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/46.png"
+			}
+		},
+		{
+			"name": "Mollify",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/47.png"
+			}
+		},
+		{
+			"name": "Witches' Supplier",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/48.png"
+			}
+		},
+		{
+			"name": "Plague Juggler",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Insect Rogue",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/49.png"
+			}
+		},
+		{
+			"name": "Distempered Despoiler",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Insect Warrior",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/50.png"
+			}
+		},
+		{
+			"name": "Swarming Grindylows",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Goblin",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/51.png"
+			}
+		},
+		{
+			"name": "Enraged Triceratops",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/52.png"
+			}
+		},
+		{
+			"name": "Grindylow Cannibal",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Goblin Berserker",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/53.png"
+			}
+		},
+		{
+			"name": "Gluttonous Huntbeast",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/54.png"
+			}
+		},
+		{
+			"name": "Ravine Regent",
+			"rarity": "common",
+			"mana_cost": "{5}{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/55.png"
+			}
+		},
+		{
+			"name": "Measure of a Mind",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Instant",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/56.png"
+			}
+		},
+		{
+			"name": "Punish Inaction",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/57.png"
+			}
+		},
+		{
+			"name": "Disorienting Blow",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/58.png"
+			}
+		},
+		{
+			"name": "Self-Destruct",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Sorcery",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/59.png"
+			}
+		},
+		{
+			"name": "Intimidating Charge",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/60.png"
+			}
+		},
+		{
+			"name": "Consumed by Impulse",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Sorcery",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/61.png"
+			}
+		},
+		{
+			"name": "Improvised Equipment",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/62.png"
+			}
+		},
+		{
+			"name": "Mob's Fervor",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Enchantment",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/63.png"
+			}
+		},
+		{
+			"name": "Kio'los Ambush",
+			"rarity": "common",
+			"mana_cost": "{5}",
+			"type": "Artifact",
+			"collector_number": "205",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/64.png"
+			}
+		},
+		{
+			"name": "Coral Astrolabe",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "196",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/65.png"
+			}
+		},
+		{
+			"name": "Saurid Effigy",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "209",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/66.png"
+			}
+		},
+		{
+			"name": "Cephalid Effigy",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "194",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/67.png"
+			}
+		},
+		{
+			"name": "Scarwitch Effigy",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "210",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/68.png"
+			}
+		},
+		{
+			"name": "Grindylow Effigy",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "204",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/69.png"
+			}
+		},
+		{
+			"name": "Fang Effigy",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "201",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/70.png"
+			}
+		},
+		{
+			"name": "Rock",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact — Equipment",
+			"collector_number": "208",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/71.png"
+			}
+		},
+		{
+			"name": "Dino Hunter's Kit",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "198",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/72.png"
+			}
+		},
+		{
+			"name": "Saurid Village",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "222",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/73.png"
+			}
+		},
+		{
+			"name": "Cephalid Palace",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "214",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/74.png"
+			}
+		},
+		{
+			"name": "Scarwitch Hovel",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "223",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/75.png"
+			}
+		},
+		{
+			"name": "Grindylow Bight",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "218",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/76.png"
+			}
+		},
+		{
+			"name": "Fang Yurt",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "216",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/77.png"
+			}
+		},
+		{
+			"name": "Fang Mystic",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Treefolk Druid",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/78.png"
+			}
+		},
+		{
+			"name": "Coniferous Visionary",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Treefolk Shaman",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/79.png"
+			}
+		},
+		{
+			"name": "Bio Ovate",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Treefolk Druid",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/80.png"
+			}
+		},
+		{
+			"name": "Rogue Jelly",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Ooze",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/81.png"
+			}
+		},
+		{
+			"name": "Fang Mentor",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Treefolk Druid",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/82.png"
+			}
+		},
+		{
+			"name": "Grazing Stegosaurus",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/83.png"
+			}
+		},
+		{
+			"name": "Nesting Matron",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/84.png"
+			}
+		},
+		{
+			"name": "Apex Predator",
+			"rarity": "common",
+			"mana_cost": "{5}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/85.png"
+			}
+		},
+		{
+			"name": "Fang Enforcer",
+			"rarity": "common",
+			"mana_cost": "{5}{G}",
+			"type": "Creature — Treefolk Shaman",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/86.png"
+			}
+		},
+		{
+			"name": "Serene Landscape",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/87.png"
+			}
+		},
+		{
+			"name": "Bear Necessities",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/88.png"
+			}
+		},
+		{
+			"name": "Acclimate",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/89.png"
+			}
+		},
+		{
+			"name": "Gift of the Lines",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/90.png"
+			}
+		},
+		{
+			"name": "Exhausting Bout",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/91.png"
+			}
+		},
+		{
+			"name": "Recycling",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/92.png"
+			}
+		},
+		{
+			"name": "Field Dressing",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/93.png"
+			}
+		},
+		{
+			"name": "Worldly Musings",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/94.png"
+			}
+		},
+		{
+			"name": "Veteran Stalker",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Lizard Warrior",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/95.png"
+			}
+		},
+		{
+			"name": "Plowshares to Swords",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Instant",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/96.png"
+			}
+		},
+		{
+			"name": "Cult of Personality",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/97.png"
+			}
+		},
+		{
+			"name": "Compsagnathus Ambush",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/98.png"
+			}
+		},
+		{
+			"name": "Toxic Symbiote",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Ooze",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/99.png"
+			}
+		},
+		{
+			"name": "Trained Carrier",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/100.png"
+			}
+		},
+		{
+			"name": "Saurid Brave",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Lizard Scout",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/101.png"
+			}
+		},
+		{
+			"name": "Tenuous Battlement",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{W}",
+			"type": "Creature — Wall",
+			"collector_number": "181",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/102.png"
+			}
+		},
+		{
+			"name": "Primal Warden",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Lizard Cleric",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/103.png"
+			}
+		},
+		{
+			"name": "Saurid Commander",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Lizard Warrior",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/104.png"
+			}
+		},
+		{
+			"name": "Kio'los Watcher",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{W}",
+			"type": "Creature — Insect",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/105.png"
+			}
+		},
+		{
+			"name": "Diplomatic Relations",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/106.png"
+			}
+		},
+		{
+			"name": "Planned Ambush",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Instant",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/107.png"
+			}
+		},
+		{
+			"name": "Nurse Back to Health",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Sorcery",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/108.png"
+			}
+		},
+		{
+			"name": "Clean Slate",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/109.png"
+			}
+		},
+		{
+			"name": "Domesticated Defense",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/110.png"
+			}
+		},
+		{
+			"name": "Bottom Feeder",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Creature — Dinosaur Fish",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/111.png"
+			}
+		},
+		{
+			"name": "Cephalid Looter",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cephalid Rogue",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/112.png"
+			}
+		},
+		{
+			"name": "Darting Bitefish",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/113.png"
+			}
+		},
+		{
+			"name": "Preparation",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/114.png"
+			}
+		},
+		{
+			"name": "Dissolve",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/115.png"
+			}
+		},
+		{
+			"name": "Natural Rewards",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/116.png"
+			}
+		},
+		{
+			"name": "Swirling Undercurrent",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}",
+			"type": "Sorcery",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/117.png"
+			}
+		},
+		{
+			"name": "Memory Heist",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/118.png"
+			}
+		},
+		{
+			"name": "Hypnotic Parasite",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/119.png"
+			}
+		},
+		{
+			"name": "Adolescent Scarwitch",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/120.png"
+			}
+		},
+		{
+			"name": "Freshly Slaughtered Prey",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Dinosaur Zombie",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/121.png"
+			}
+		},
+		{
+			"name": "Frothing Daggerclaw",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/122.png"
+			}
+		},
+		{
+			"name": "Fang Agitator",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Treefolk Druid",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/123.png"
+			}
+		},
+		{
+			"name": "Scarwitch Reaper",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/124.png"
+			}
+		},
+		{
+			"name": "Witch's Edict",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Instant",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/125.png"
+			}
+		},
+		{
+			"name": "Venomous Spore Cloud",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/126.png"
+			}
+		},
+		{
+			"name": "Draw the Scavengers",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/127.png"
+			}
+		},
+		{
+			"name": "Bloody Portents",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/128.png"
+			}
+		},
+		{
+			"name": "Scarwitch Revival",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Enchantment",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/129.png"
+			}
+		},
+		{
+			"name": "Living Hemorrhage",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Ooze",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/130.png"
+			}
+		},
+		{
+			"name": "Pyrosaur",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/131.png"
+			}
+		},
+		{
+			"name": "Domri's Partner",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/132.png"
+			}
+		},
+		{
+			"name": "Viashino Heretic",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Lizard",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/133.png"
+			}
+		},
+		{
+			"name": "Earth-Shaker",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/134.png"
+			}
+		},
+		{
+			"name": "Storm the Beach",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/135.png"
+			}
+		},
+		{
+			"name": "Lucky Strike",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/136.png"
+			}
+		},
+		{
+			"name": "Brute-force Collaboration",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/137.png"
+			}
+		},
+		{
+			"name": "Marooned",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{R}",
+			"type": "Sorcery",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/138.png"
+			}
+		},
+		{
+			"name": "Die Fired",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Enchantment",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/139.png"
+			}
+		},
+		{
+			"name": "Cephalid Trader",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Creature — Cephalid Rogue",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/140.png"
+			}
+		},
+		{
+			"name": "Fang Lord",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Treefolk Druid",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/141.png"
+			}
+		},
+		{
+			"name": "Domri's Mount",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/142.png"
+			}
+		},
+		{
+			"name": "Fang Aggressor",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Treefolk Shaman",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/143.png"
+			}
+		},
+		{
+			"name": "Hatchling Guardian",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/144.png"
+			}
+		},
+		{
+			"name": "Doyouthinkhesaurus",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/145.png"
+			}
+		},
+		{
+			"name": "Walk It Off",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/146.png"
+			}
+		},
+		{
+			"name": "Awaken the Lines",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Sorcery",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/147.png"
+			}
+		},
+		{
+			"name": "Miming Slime",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/148.png"
+			}
+		},
+		{
+			"name": "Arboreal Ascent",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/149.png"
+			}
+		},
+		{
+			"name": "Fang Communist",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Creature — Treefolk Druid",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/150.png"
+			}
+		},
+		{
+			"name": "Lost Scroll",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "206",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/151.png"
+			}
+		},
+		{
+			"name": "Volcanic Didgeridoo",
+			"rarity": "uncommon",
+			"mana_cost": "{4}",
+			"type": "Artifact",
+			"collector_number": "213",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/152.png"
+			}
+		},
+		{
+			"name": "Coral Fortification",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "197",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/153.png"
+			}
+		},
+		{
+			"name": "Nested Cauldron",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "207",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/154.png"
+			}
+		},
+		{
+			"name": "Grindylow Flotilla",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/155.png"
+			}
+		},
+		{
+			"name": "Cloak of Slime",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Artifact — Equipment",
+			"collector_number": "195",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/156.png"
+			}
+		},
+		{
+			"name": "Fullered Athame",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "203",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/157.png"
+			}
+		},
+		{
+			"name": "Flinthead Spear",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "202",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/158.png"
+			}
+		},
+		{
+			"name": "Dinoskin Jacket",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "199",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/159.png"
+			}
+		},
+		{
+			"name": "The Great Valley",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "217",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/160.png"
+			}
+		},
+		{
+			"name": "Unstable Fault",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "225",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/161.png"
+			}
+		},
+		{
+			"name": "Cephalid Starcatcher",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Cephalid Mystic",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/162.png"
+			}
+		},
+		{
+			"name": "Saurid Fieldhand",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Lizard",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/163.png"
+			}
+		},
+		{
+			"name": "Saurid Hero",
+			"rarity": "rare",
+			"mana_cost": "{2}{R/W}",
+			"type": "Creature — Lizard Warrior",
+			"collector_number": "192",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/164.png"
+			}
+		},
+		{
+			"name": "Discipline",
+			"rarity": "rare",
+			"mana_cost": "{4}{W}",
+			"type": "Creature — Incarnation",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/165.png"
+			}
+		},
+		{
+			"name": "Leyline of Liberation",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/166.png"
+			}
+		},
+		{
+			"name": "Jolly Cooperation",
+			"rarity": "rare",
+			"mana_cost": "{4}{W}",
+			"type": "Enchantment",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/167.png"
+			}
+		},
+		{
+			"name": "Buddy System",
+			"rarity": "rare",
+			"mana_cost": "{4}{W}",
+			"type": "Sorcery",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/168.png"
+			}
+		},
+		{
+			"name": "Cephalid Hedge-Mage",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cephalid Mystic",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/169.png"
+			}
+		},
+		{
+			"name": "Cephalid Grappler",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Cephalid Warrior",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/170.png"
+			}
+		},
+		{
+			"name": "Prudence",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Incarnation",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/171.png"
+			}
+		},
+		{
+			"name": "Mimicry",
+			"rarity": "rare",
+			"mana_cost": "{2}{G/U}",
+			"type": "Instant",
+			"collector_number": "193",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/172.png"
+			}
+		},
+		{
+			"name": "Leyline of Sabotage",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Enchantment",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/173.png"
+			}
+		},
+		{
+			"name": "Overtax",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/174.png"
+			}
+		},
+		{
+			"name": "Scarwitch Oracle",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Insect Cleric",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/175.png"
+			}
+		},
+		{
+			"name": "Necrotic Ooze",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Ooze",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/176.png"
+			}
+		},
+		{
+			"name": "Doom",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Incarnation",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/177.png"
+			}
+		},
+		{
+			"name": "Sap Essence",
+			"rarity": "rare",
+			"mana_cost": "{3}{W/B}",
+			"type": "Instant",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/178.png"
+			}
+		},
+		{
+			"name": "Leyline of Return",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Enchantment",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/179.png"
+			}
+		},
+		{
+			"name": "Doom Laid Bare",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/180.png"
+			}
+		},
+		{
+			"name": "Grindylow Strategist",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Goblin",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/181.png"
+			}
+		},
+		{
+			"name": "Impetus",
+			"rarity": "rare",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Incarnation",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/182.png"
+			}
+		},
+		{
+			"name": "Dimorphodon Matriarch",
+			"rarity": "rare",
+			"mana_cost": "{5}{R}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/183.png"
+			}
+		},
+		{
+			"name": "Magmatic Pitfall",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/184.png"
+			}
+		},
+		{
+			"name": "Leyline of Mirage",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}",
+			"type": "Enchantment",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/185.png"
+			}
+		},
+		{
+			"name": "Scupper the Mind",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/186.png"
+			}
+		},
+		{
+			"name": "Slime Supplicant",
+			"rarity": "rare",
+			"mana_cost": "{X}{B/G}",
+			"type": "Creature — Ooze",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/187.png"
+			}
+		},
+		{
+			"name": "Tazox, Hyant's Son",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}",
+			"type": "Legendary Creature — Treefolk",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/188.png"
+			}
+		},
+		{
+			"name": "Evolution",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Incarnation",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/189.png"
+			}
+		},
+		{
+			"name": "Territorial Regent",
+			"rarity": "rare",
+			"mana_cost": "{5}{G}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/190.png"
+			}
+		},
+		{
+			"name": "Leyline of Growth",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}",
+			"type": "Enchantment",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/191.png"
+			}
+		},
+		{
+			"name": "Revenge of the Ooze",
+			"rarity": "rare",
+			"mana_cost": "{X}{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/192.png"
+			}
+		},
+		{
+			"name": "Sozok, Scarwitch Progenitor",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{B}",
+			"type": "Legendary Creature — Insect Vampire Cleric",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/193.png"
+			}
+		},
+		{
+			"name": "Aberran, Fang Hyant",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Legendary Creature — Treefolk Druid",
+			"collector_number": "178",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/194.png"
+			}
+		},
+		{
+			"name": "Blind Qal'rün, the Obscured",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Cephalid Mystic",
+			"collector_number": "182",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/195.png"
+			}
+		},
+		{
+			"name": "Eskarl, Inscensed Warleader",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Legendary Creature — Lizard Warrior",
+			"collector_number": "180",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/196.png"
+			}
+		},
+		{
+			"name": "Tamiyo's Pop-up Bestiary",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Artifact",
+			"collector_number": "212",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/197.png"
+			}
+		},
+		{
+			"name": "Domri's Staff",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact",
+			"collector_number": "200",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/198.png"
+			}
+		},
+		{
+			"name": "Shield of the Auritas",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Artifact — Equipment",
+			"collector_number": "211",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/199.png"
+			}
+		},
+		{
+			"name": "Venerated Volcano",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Mountain Plains",
+			"collector_number": "226",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/200.png"
+			}
+		},
+		{
+			"name": "Deep-Sea Dominion",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Forest Island",
+			"collector_number": "215",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/201.png"
+			}
+		},
+		{
+			"name": "Remote Roost",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Plains Swamp",
+			"collector_number": "221",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/202.png"
+			}
+		},
+		{
+			"name": "Populated Peninsula",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Island Mountain",
+			"collector_number": "219",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/203.png"
+			}
+		},
+		{
+			"name": "Sheltered Swale",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Swamp Forest",
+			"collector_number": "224",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/204.png"
+			}
+		},
+		{
+			"name": "Primordial Nexus",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Legendary Land",
+			"collector_number": "220",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/205.png"
+			}
+		},
+		{
+			"name": "Ascetic Cleansing",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}",
+			"type": "Sorcery",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/206.png"
+			}
+		},
+		{
+			"name": "Celestial Fortune",
+			"rarity": "mythic",
+			"mana_cost": "{5}{U}",
+			"type": "Instant",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/207.png"
+			}
+		},
+		{
+			"name": "Sozok's Hunger",
+			"rarity": "mythic",
+			"mana_cost": "{4}{B}",
+			"type": "Sorcery",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/208.png"
+			}
+		},
+		{
+			"name": "Volcano's Blessing",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}",
+			"type": "Enchantment",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/209.png"
+			}
+		},
+		{
+			"name": "Living Leyline",
+			"rarity": "mythic",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Elemental Ooze",
+			"collector_number": "159",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/210.png"
+			}
+		},
+		{
+			"name": "The Ultimoss",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}{B}{G}",
+			"type": "Legendary Creature — Fungus",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/211.png"
+			}
+		},
+		{
+			"name": "The Mimeoplasm",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{G}{U}",
+			"type": "Legendary Creature — Ooze",
+			"collector_number": "186",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/212.png"
+			}
+		},
+		{
+			"name": "The Archocian",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{R}{W}",
+			"type": "Legendary Creature — Salamander",
+			"collector_number": "184",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/213.png"
+			}
+		},
+		{
+			"name": "The Auritas",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{U}{R}",
+			"type": "Legendary Creature — Nautilus",
+			"collector_number": "185",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/214.png"
+			}
+		},
+		{
+			"name": "The Solaraptor",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W}{B}",
+			"type": "Legendary Creature — Phoenix",
+			"collector_number": "187",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/215.png"
+			}
+		},
+		{
+			"name": "Crowd Follower",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Goblin Berserker",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/216.png"
+			}
+		},
+		{
+			"name": "Grindylow Pioneer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/R}",
+			"type": "Creature — Goblin Shaman",
+			"collector_number": "190",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/217.png"
+			}
+		},
+		{
+			"name": "Grindylow Interrogator",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Goblin Berserker",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/218.png"
+			}
+		},
+		{
+			"name": "Grindylow Wavemaster",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Goblin Shaman",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/219.png"
+			}
+		},
+		{
+			"name": "Grindylow Planner",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Goblin Shaman",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/220.png"
+			}
+		},
+		{
+			"name": "Mindbent Grindylow",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Creature — Goblin Berserker",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/221.png"
+			}
+		},
+		{
+			"name": "Komn, Insatiable Voyager",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Legendary Creature — Goblin Berserker",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/222.png"
+			}
+		},
+		{
+			"name": "Domri, Dinospeaker",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Planeswalker — Domri",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/223.png"
+			}
+		},
+		{
+			"name": "Tamiyo, Stranded Scholar",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}{U}",
+			"type": "Planeswalker — Tamiyo",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/224.png"
+			}
+		},
+		{
+			"name": "Grindylow Scout",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Goblin Scout",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/MUR-files/img/225.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Saurid Fieldhand
+	2 Saurid Hero
+	2 Discipline
+	2 Leyline of Liberation
+	2 Jolly Cooperation
+	2 Buddy System
+	2 Cephalid Hedge-Mage
+	2 Cephalid Grappler
+	2 Prudence
+	2 Mimicry
+	2 Leyline of Sabotage
+	2 Overtax
+	2 Scarwitch Oracle
+	2 Necrotic Ooze
+	2 Doom
+	2 Sap Essence
+	2 Leyline of Return
+	2 Doom Laid Bare
+	2 Grindylow Strategist
+	2 Impetus
+	2 Dimorphodon Matriarch
+	2 Magmatic Pitfall
+	2 Leyline of Mirage
+	2 Scupper the Mind
+	2 Slime Supplicant
+	1 Tazox, Hyant's Son
+	2 Evolution
+	2 Territorial Regent
+	2 Leyline of Growth
+	2 Revenge of the Ooze
+	2 Sozok, Scarwitch Progenitor
+	2 Aberran, Fang Hyant
+	2 Blind Qal'rün, the Obscured
+	2 Eskarl, Inscensed Warleader
+	2 Tamiyo's Pop-up Bestiary
+	2 Domri's Staff
+	2 Shield of the Auritas
+	2 Venerated Volcano
+	2 Deep-Sea Dominion
+	2 Remote Roost
+	2 Populated Peninsula
+	2 Sheltered Swale
+	2 Primordial Nexus
+	1 Ascetic Cleansing
+	1 Celestial Fortune
+	1 Sozok's Hunger
+	1 Volcano's Blessing
+	1 Living Leyline
+	1 The Ultimoss
+	1 The Mimeoplasm
+	1 The Archocian
+	1 The Auritas
+	1 The Solaraptor
+	2 Komn, Insatiable Voyager
+	1 Domri, Dinospeaker
+	1 Tamiyo, Stranded Scholar
+[uncommon(3)]
+	4 Exhaust
+	4 Trained Carrier
+	4 Saurid Brave
+	4 Tenuous Battlement
+	4 Primal Warden
+	4 Saurid Commander
+	4 Kio'los Watcher
+	4 Diplomatic Relations
+	4 Planned Ambush
+	4 Nurse Back to Health
+	4 Clean Slate
+	4 Domesticated Defense
+	4 Bottom Feeder
+	4 Cephalid Looter
+	4 Darting Bitefish
+	4 Preparation
+	4 Dissolve
+	4 Natural Rewards
+	4 Swirling Undercurrent
+	4 Memory Heist
+	4 Hypnotic Parasite
+	4 Adolescent Scarwitch
+	4 Freshly Slaughtered Prey
+	4 Frothing Daggerclaw
+	4 Fang Agitator
+	4 Scarwitch Reaper
+	4 Witch's Edict
+	4 Venomous Spore Cloud
+	4 Draw the Scavengers
+	4 Bloody Portents
+	4 Scarwitch Revival
+	4 Living Hemorrhage
+	4 Pyrosaur
+	4 Domri's Partner
+	4 Viashino Heretic
+	4 Earth-Shaker
+	4 Storm the Beach
+	4 Lucky Strike
+	4 Brute-force Collaboration
+	4 Marooned
+	4 Die Fired
+	4 Cephalid Trader
+	4 Fang Lord
+	4 Domri's Mount
+	4 Fang Aggressor
+	4 Hatchling Guardian
+	4 Doyouthinkhesaurus
+	4 Walk It Off
+	4 Awaken the Lines
+	4 Miming Slime
+	4 Arboreal Ascent
+	4 Fang Communist
+	4 Lost Scroll
+	4 Volcanic Didgeridoo
+	4 Coral Fortification
+	4 Nested Cauldron
+	4 Grindylow Flotilla
+	4 Cloak of Slime
+	4 Fullered Athame
+	4 Flinthead Spear
+	4 Dinoskin Jacket
+	4 The Great Valley
+	4 Unstable Fault
+	4 Cephalid Starcatcher
+	4 Grindylow Pioneer
+	4 Grindylow Wavemaster
+	4 Mindbent Grindylow
+[common(6)]
+	8 Flanking Hunter
+	8 Emboldened Adherent
+	8 Philosoraptor
+	8 Saurid Balmhealer
+	8 Renounced Scarwitch
+	8 Saurid Vanguard
+	8 Pillarfield Saurus
+	8 Saurid Feastmaster
+	8 Protective Carnivore
+	8 Veteran's Dive
+	8 Don't Be a Hero
+	8 Arrant Disbelief
+	8 Rallied Ambush
+	8 Group Tactics
+	8 Night Watch
+	8 Dire Trilobyte
+	8 Cautious Pteradon
+	8 Cephalid Vanguard
+	8 Cephalid Navigator
+	8 Fast-Learning Squid
+	8 Placid Plesiosaur
+	8 Messenger Squid
+	8 Tamed Megalodon
+	8 Leaping Liopleurodon
+	8 Fluster
+	8 Essence Scatter
+	8 Tidal Change
+	8 Read the Skies
+	8 Sudden Riptide
+	8 Adaptive Learning
+	8 Adversarial Wisdom
+	8 Mystic Trough
+	8 Mosquito Hexwright
+	8 Starved Dimorphodon
+	8 Organ Donor
+	8 Carrionfiend Parasite
+	8 Rabid Spinosaur
+	8 Blood Funneler
+	8 Game-Trail Stalker
+	8 Acidic Reprisal
+	8 Stay Buried
+	8 Digest
+	8 Memories in the Blood
+	8 Corpse Exchange
+	8 Master's Gift
+	8 Poisoned Flesh
+	8 Mollify
+	8 Witches' Supplier
+	8 Plague Juggler
+	8 Distempered Despoiler
+	8 Swarming Grindylows
+	8 Enraged Triceratops
+	8 Grindylow Cannibal
+	8 Gluttonous Huntbeast
+	8 Ravine Regent
+	8 Measure of a Mind
+	8 Punish Inaction
+	8 Disorienting Blow
+	8 Self-Destruct
+	8 Intimidating Charge
+	8 Consumed by Impulse
+	8 Improvised Equipment
+	8 Mob's Fervor
+	8 Kio'los Ambush
+	8 Coral Astrolabe
+	8 Saurid Effigy
+	8 Cephalid Effigy
+	8 Scarwitch Effigy
+	8 Grindylow Effigy
+	8 Fang Effigy
+	8 Rock
+	8 Dino Hunter's Kit
+	8 Saurid Village
+	8 Cephalid Palace
+	8 Scarwitch Hovel
+	8 Grindylow Bight
+	8 Fang Yurt
+	8 Fang Mystic
+	8 Coniferous Visionary
+	8 Bio Ovate
+	8 Rogue Jelly
+	8 Fang Mentor
+	8 Grazing Stegosaurus
+	8 Nesting Matron
+	8 Apex Predator
+	8 Fang Enforcer
+	8 Serene Landscape
+	8 Bear Necessities
+	8 Acclimate
+	8 Gift of the Lines
+	8 Exhausting Bout
+	8 Recycling
+	8 Field Dressing
+	8 Worldly Musings
+	8 Veteran Stalker
+	8 Plowshares to Swords
+	8 Cult of Personality
+	8 Compsagnathus Ambush
+	8 Toxic Symbiote
+	8 Crowd Follower
+	8 Grindylow Interrogator
+	8 Grindylow Planner
+	8 Grindylow Scout
+[common | masterpiece(1)]
+	8 Flanking Hunter
+	8 Emboldened Adherent
+	8 Philosoraptor
+	8 Saurid Balmhealer
+	8 Renounced Scarwitch
+	8 Saurid Vanguard
+	8 Pillarfield Saurus
+	8 Saurid Feastmaster
+	8 Protective Carnivore
+	8 Veteran's Dive
+	8 Don't Be a Hero
+	8 Arrant Disbelief
+	8 Rallied Ambush
+	8 Group Tactics
+	8 Night Watch
+	8 Dire Trilobyte
+	8 Cautious Pteradon
+	8 Cephalid Vanguard
+	8 Cephalid Navigator
+	8 Fast-Learning Squid
+	8 Placid Plesiosaur
+	8 Messenger Squid
+	8 Tamed Megalodon
+	8 Leaping Liopleurodon
+	8 Fluster
+	8 Essence Scatter
+	8 Tidal Change
+	8 Read the Skies
+	8 Sudden Riptide
+	8 Adaptive Learning
+	8 Adversarial Wisdom
+	8 Mystic Trough
+	8 Mosquito Hexwright
+	8 Starved Dimorphodon
+	8 Organ Donor
+	8 Carrionfiend Parasite
+	8 Rabid Spinosaur
+	8 Blood Funneler
+	8 Game-Trail Stalker
+	8 Acidic Reprisal
+	8 Stay Buried
+	8 Digest
+	8 Memories in the Blood
+	8 Corpse Exchange
+	8 Master's Gift
+	8 Poisoned Flesh
+	8 Mollify
+	8 Witches' Supplier
+	8 Plague Juggler
+	8 Distempered Despoiler
+	8 Swarming Grindylows
+	8 Enraged Triceratops
+	8 Grindylow Cannibal
+	8 Gluttonous Huntbeast
+	8 Ravine Regent
+	8 Measure of a Mind
+	8 Punish Inaction
+	8 Disorienting Blow
+	8 Self-Destruct
+	8 Intimidating Charge
+	8 Consumed by Impulse
+	8 Improvised Equipment
+	8 Mob's Fervor
+	8 Kio'los Ambush
+	8 Coral Astrolabe
+	8 Saurid Effigy
+	8 Cephalid Effigy
+	8 Scarwitch Effigy
+	8 Grindylow Effigy
+	8 Fang Effigy
+	8 Rock
+	8 Dino Hunter's Kit
+	8 Saurid Village
+	8 Cephalid Palace
+	8 Scarwitch Hovel
+	8 Grindylow Bight
+	8 Fang Yurt
+	8 Fang Mystic
+	8 Coniferous Visionary
+	8 Bio Ovate
+	8 Rogue Jelly
+	8 Fang Mentor
+	8 Grazing Stegosaurus
+	8 Nesting Matron
+	8 Apex Predator
+	8 Fang Enforcer
+	8 Serene Landscape
+	8 Bear Necessities
+	8 Acclimate
+	8 Gift of the Lines
+	8 Exhausting Bout
+	8 Recycling
+	8 Field Dressing
+	8 Worldly Musings
+	8 Veteran Stalker
+	8 Plowshares to Swords
+	8 Cult of Personality
+	8 Compsagnathus Ambush
+	8 Toxic Symbiote
+	8 Crowd Follower
+	8 Grindylow Interrogator
+	8 Grindylow Planner
+	8 Grindylow Scout
+[foil(1)]
+	12 Flanking Hunter
+	12 Emboldened Adherent
+	12 Philosoraptor
+	12 Saurid Balmhealer
+	12 Renounced Scarwitch
+	12 Saurid Vanguard
+	12 Pillarfield Saurus
+	12 Saurid Feastmaster
+	12 Protective Carnivore
+	12 Veteran's Dive
+	12 Don't Be a Hero
+	12 Arrant Disbelief
+	12 Rallied Ambush
+	12 Group Tactics
+	12 Night Watch
+	12 Dire Trilobyte
+	12 Cautious Pteradon
+	12 Cephalid Vanguard
+	12 Cephalid Navigator
+	12 Fast-Learning Squid
+	12 Placid Plesiosaur
+	12 Messenger Squid
+	12 Tamed Megalodon
+	12 Leaping Liopleurodon
+	12 Fluster
+	12 Essence Scatter
+	12 Tidal Change
+	12 Read the Skies
+	6 Exhaust
+	12 Sudden Riptide
+	12 Adaptive Learning
+	12 Adversarial Wisdom
+	12 Mystic Trough
+	12 Mosquito Hexwright
+	12 Starved Dimorphodon
+	12 Organ Donor
+	12 Carrionfiend Parasite
+	12 Rabid Spinosaur
+	12 Blood Funneler
+	12 Game-Trail Stalker
+	12 Acidic Reprisal
+	12 Stay Buried
+	12 Digest
+	12 Memories in the Blood
+	12 Corpse Exchange
+	12 Master's Gift
+	12 Poisoned Flesh
+	12 Mollify
+	12 Witches' Supplier
+	12 Plague Juggler
+	12 Distempered Despoiler
+	12 Swarming Grindylows
+	12 Enraged Triceratops
+	12 Grindylow Cannibal
+	12 Gluttonous Huntbeast
+	12 Ravine Regent
+	12 Measure of a Mind
+	12 Punish Inaction
+	12 Disorienting Blow
+	12 Self-Destruct
+	12 Intimidating Charge
+	12 Consumed by Impulse
+	12 Improvised Equipment
+	12 Mob's Fervor
+	12 Kio'los Ambush
+	12 Coral Astrolabe
+	12 Saurid Effigy
+	12 Cephalid Effigy
+	12 Scarwitch Effigy
+	12 Grindylow Effigy
+	12 Fang Effigy
+	12 Rock
+	12 Dino Hunter's Kit
+	12 Saurid Village
+	12 Cephalid Palace
+	12 Scarwitch Hovel
+	12 Grindylow Bight
+	12 Fang Yurt
+	12 Fang Mystic
+	12 Coniferous Visionary
+	12 Bio Ovate
+	12 Rogue Jelly
+	12 Fang Mentor
+	12 Grazing Stegosaurus
+	12 Nesting Matron
+	12 Apex Predator
+	12 Fang Enforcer
+	12 Serene Landscape
+	12 Bear Necessities
+	12 Acclimate
+	12 Gift of the Lines
+	12 Exhausting Bout
+	12 Recycling
+	12 Field Dressing
+	12 Worldly Musings
+	12 Veteran Stalker
+	12 Plowshares to Swords
+	12 Cult of Personality
+	12 Compsagnathus Ambush
+	12 Toxic Symbiote
+	6 Trained Carrier
+	6 Saurid Brave
+	6 Tenuous Battlement
+	6 Primal Warden
+	6 Saurid Commander
+	6 Kio'los Watcher
+	6 Diplomatic Relations
+	6 Planned Ambush
+	6 Nurse Back to Health
+	6 Clean Slate
+	6 Domesticated Defense
+	6 Bottom Feeder
+	6 Cephalid Looter
+	6 Darting Bitefish
+	6 Preparation
+	6 Dissolve
+	6 Natural Rewards
+	6 Swirling Undercurrent
+	6 Memory Heist
+	6 Hypnotic Parasite
+	6 Adolescent Scarwitch
+	6 Freshly Slaughtered Prey
+	6 Frothing Daggerclaw
+	6 Fang Agitator
+	6 Scarwitch Reaper
+	6 Witch's Edict
+	6 Venomous Spore Cloud
+	6 Draw the Scavengers
+	6 Bloody Portents
+	6 Scarwitch Revival
+	6 Living Hemorrhage
+	6 Pyrosaur
+	6 Domri's Partner
+	6 Viashino Heretic
+	6 Earth-Shaker
+	6 Storm the Beach
+	6 Lucky Strike
+	6 Brute-force Collaboration
+	6 Marooned
+	6 Die Fired
+	6 Cephalid Trader
+	6 Fang Lord
+	6 Domri's Mount
+	6 Fang Aggressor
+	6 Hatchling Guardian
+	6 Doyouthinkhesaurus
+	6 Walk It Off
+	6 Awaken the Lines
+	6 Miming Slime
+	6 Arboreal Ascent
+	6 Fang Communist
+	6 Lost Scroll
+	6 Volcanic Didgeridoo
+	6 Coral Fortification
+	6 Nested Cauldron
+	6 Grindylow Flotilla
+	6 Cloak of Slime
+	6 Fullered Athame
+	6 Flinthead Spear
+	6 Dinoskin Jacket
+	6 The Great Valley
+	6 Unstable Fault
+	6 Cephalid Starcatcher
+	2 Saurid Fieldhand
+	2 Saurid Hero
+	2 Discipline
+	2 Leyline of Liberation
+	2 Jolly Cooperation
+	2 Buddy System
+	2 Cephalid Hedge-Mage
+	2 Cephalid Grappler
+	2 Prudence
+	2 Mimicry
+	2 Leyline of Sabotage
+	2 Overtax
+	2 Scarwitch Oracle
+	2 Necrotic Ooze
+	2 Doom
+	2 Sap Essence
+	2 Leyline of Return
+	2 Doom Laid Bare
+	2 Grindylow Strategist
+	2 Impetus
+	2 Dimorphodon Matriarch
+	2 Magmatic Pitfall
+	2 Leyline of Mirage
+	2 Scupper the Mind
+	2 Slime Supplicant
+	1 Tazox, Hyant's Son
+	2 Evolution
+	2 Territorial Regent
+	2 Leyline of Growth
+	2 Revenge of the Ooze
+	2 Sozok, Scarwitch Progenitor
+	2 Aberran, Fang Hyant
+	2 Blind Qal'rün, the Obscured
+	2 Eskarl, Inscensed Warleader
+	2 Tamiyo's Pop-up Bestiary
+	2 Domri's Staff
+	2 Shield of the Auritas
+	2 Venerated Volcano
+	2 Deep-Sea Dominion
+	2 Remote Roost
+	2 Populated Peninsula
+	2 Sheltered Swale
+	2 Primordial Nexus
+	1 Ascetic Cleansing
+	1 Celestial Fortune
+	1 Sozok's Hunger
+	1 Volcano's Blessing
+	1 Living Leyline
+	1 The Ultimoss
+	1 The Mimeoplasm
+	1 The Archocian
+	1 The Auritas
+	1 The Solaraptor
+	12 Crowd Follower
+	6 Grindylow Pioneer
+	12 Grindylow Interrogator
+	6 Grindylow Wavemaster
+	12 Grindylow Planner
+	6 Mindbent Grindylow
+	2 Komn, Insatiable Voyager
+	1 Domri, Dinospeaker
+	1 Tamiyo, Stranded Scholar
+	12 Grindylow Scout
+[wildcard(1)]
+	6 Flanking Hunter
+	6 Emboldened Adherent
+	6 Philosoraptor
+	6 Saurid Balmhealer
+	6 Renounced Scarwitch
+	6 Saurid Vanguard
+	6 Pillarfield Saurus
+	6 Saurid Feastmaster
+	6 Protective Carnivore
+	6 Veteran's Dive
+	6 Don't Be a Hero
+	6 Arrant Disbelief
+	6 Rallied Ambush
+	6 Group Tactics
+	6 Night Watch
+	6 Dire Trilobyte
+	6 Cautious Pteradon
+	6 Cephalid Vanguard
+	6 Cephalid Navigator
+	6 Fast-Learning Squid
+	6 Placid Plesiosaur
+	6 Messenger Squid
+	6 Tamed Megalodon
+	6 Leaping Liopleurodon
+	6 Fluster
+	6 Essence Scatter
+	6 Tidal Change
+	6 Read the Skies
+	15 Exhaust
+	6 Sudden Riptide
+	6 Adaptive Learning
+	6 Adversarial Wisdom
+	6 Mystic Trough
+	6 Mosquito Hexwright
+	6 Starved Dimorphodon
+	6 Organ Donor
+	6 Carrionfiend Parasite
+	6 Rabid Spinosaur
+	6 Blood Funneler
+	6 Game-Trail Stalker
+	6 Acidic Reprisal
+	6 Stay Buried
+	6 Digest
+	6 Memories in the Blood
+	6 Corpse Exchange
+	6 Master's Gift
+	6 Poisoned Flesh
+	6 Mollify
+	6 Witches' Supplier
+	6 Plague Juggler
+	6 Distempered Despoiler
+	6 Swarming Grindylows
+	6 Enraged Triceratops
+	6 Grindylow Cannibal
+	6 Gluttonous Huntbeast
+	6 Ravine Regent
+	6 Measure of a Mind
+	6 Punish Inaction
+	6 Disorienting Blow
+	6 Self-Destruct
+	6 Intimidating Charge
+	6 Consumed by Impulse
+	6 Improvised Equipment
+	6 Mob's Fervor
+	6 Kio'los Ambush
+	6 Coral Astrolabe
+	6 Saurid Effigy
+	6 Cephalid Effigy
+	6 Scarwitch Effigy
+	6 Grindylow Effigy
+	6 Fang Effigy
+	6 Rock
+	6 Dino Hunter's Kit
+	6 Saurid Village
+	6 Cephalid Palace
+	6 Scarwitch Hovel
+	6 Grindylow Bight
+	6 Fang Yurt
+	6 Fang Mystic
+	6 Coniferous Visionary
+	6 Bio Ovate
+	6 Rogue Jelly
+	6 Fang Mentor
+	6 Grazing Stegosaurus
+	6 Nesting Matron
+	6 Apex Predator
+	6 Fang Enforcer
+	6 Serene Landscape
+	6 Bear Necessities
+	6 Acclimate
+	6 Gift of the Lines
+	6 Exhausting Bout
+	6 Recycling
+	6 Field Dressing
+	6 Worldly Musings
+	6 Veteran Stalker
+	6 Plowshares to Swords
+	6 Cult of Personality
+	6 Compsagnathus Ambush
+	6 Toxic Symbiote
+	15 Trained Carrier
+	15 Saurid Brave
+	15 Tenuous Battlement
+	15 Primal Warden
+	15 Saurid Commander
+	15 Kio'los Watcher
+	15 Diplomatic Relations
+	15 Planned Ambush
+	15 Nurse Back to Health
+	15 Clean Slate
+	15 Domesticated Defense
+	15 Bottom Feeder
+	15 Cephalid Looter
+	15 Darting Bitefish
+	15 Preparation
+	15 Dissolve
+	15 Natural Rewards
+	15 Swirling Undercurrent
+	15 Memory Heist
+	15 Hypnotic Parasite
+	15 Adolescent Scarwitch
+	15 Freshly Slaughtered Prey
+	15 Frothing Daggerclaw
+	15 Fang Agitator
+	15 Scarwitch Reaper
+	15 Witch's Edict
+	15 Venomous Spore Cloud
+	15 Draw the Scavengers
+	15 Bloody Portents
+	15 Scarwitch Revival
+	15 Living Hemorrhage
+	15 Pyrosaur
+	15 Domri's Partner
+	15 Viashino Heretic
+	15 Earth-Shaker
+	15 Storm the Beach
+	15 Lucky Strike
+	15 Brute-force Collaboration
+	15 Marooned
+	15 Die Fired
+	15 Cephalid Trader
+	15 Fang Lord
+	15 Domri's Mount
+	15 Fang Aggressor
+	15 Hatchling Guardian
+	15 Doyouthinkhesaurus
+	15 Walk It Off
+	15 Awaken the Lines
+	15 Miming Slime
+	15 Arboreal Ascent
+	15 Fang Communist
+	15 Lost Scroll
+	15 Volcanic Didgeridoo
+	15 Coral Fortification
+	15 Nested Cauldron
+	15 Grindylow Flotilla
+	15 Cloak of Slime
+	15 Fullered Athame
+	15 Flinthead Spear
+	15 Dinoskin Jacket
+	15 The Great Valley
+	15 Unstable Fault
+	15 Cephalid Starcatcher
+	7 Saurid Fieldhand
+	7 Saurid Hero
+	7 Discipline
+	7 Leyline of Liberation
+	7 Jolly Cooperation
+	7 Buddy System
+	7 Cephalid Hedge-Mage
+	7 Cephalid Grappler
+	7 Prudence
+	7 Mimicry
+	7 Leyline of Sabotage
+	7 Overtax
+	7 Scarwitch Oracle
+	7 Necrotic Ooze
+	7 Doom
+	7 Sap Essence
+	7 Leyline of Return
+	7 Doom Laid Bare
+	7 Grindylow Strategist
+	7 Impetus
+	7 Dimorphodon Matriarch
+	7 Magmatic Pitfall
+	7 Leyline of Mirage
+	7 Scupper the Mind
+	7 Slime Supplicant
+	4 Tazox, Hyant's Son
+	7 Evolution
+	7 Territorial Regent
+	7 Leyline of Growth
+	7 Revenge of the Ooze
+	7 Sozok, Scarwitch Progenitor
+	7 Aberran, Fang Hyant
+	7 Blind Qal'rün, the Obscured
+	7 Eskarl, Inscensed Warleader
+	7 Tamiyo's Pop-up Bestiary
+	7 Domri's Staff
+	7 Shield of the Auritas
+	7 Venerated Volcano
+	7 Deep-Sea Dominion
+	7 Remote Roost
+	7 Populated Peninsula
+	7 Sheltered Swale
+	7 Primordial Nexus
+	4 Ascetic Cleansing
+	4 Celestial Fortune
+	4 Sozok's Hunger
+	4 Volcano's Blessing
+	4 Living Leyline
+	4 The Ultimoss
+	4 The Mimeoplasm
+	4 The Archocian
+	4 The Auritas
+	4 The Solaraptor
+	6 Crowd Follower
+	15 Grindylow Pioneer
+	6 Grindylow Interrogator
+	15 Grindylow Wavemaster
+	6 Grindylow Planner
+	15 Mindbent Grindylow
+	7 Komn, Insatiable Voyager
+	4 Domri, Dinospeaker
+	4 Tamiyo, Stranded Scholar
+	6 Grindylow Scout

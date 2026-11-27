@@ -1,0 +1,3901 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>MUR</name>
+			<longname></longname>
+			<settype>Custom</settype>
+			<releasedate>2026-11-27</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Flanking Hunter</name>
+			<text>First strike
+Flanking Hunter cannot attack or block alone.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/0.png" num="11">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Emboldened Adherent</name>
+			<text>Outfit — Emboldened Adherent gets +2/+1 as long as you control three or more creatures that share a creature type.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/1.png" num="10">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Philosoraptor</name>
+			<text>Lifelink
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/2.png" num="18">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Balmhealer</name>
+			<text>When Saurid Balmhealer enters the battlefield, you may gain 1 life for each creature you control.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/3.png" num="26">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Renounced Scarwitch</name>
+			<text>Flying
+When Renounced Scarwitch enters the battlefield, put a +1/+1 counter on another target creature you control.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/4.png" num="25">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Vanguard</name>
+			<text>Vigilance
+{R}, {T}: Target creature can&apos;t block this turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/5.png" num="31">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pillarfield Saurus</name>
+			<text>First strike
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/6.png" num="19">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Feastmaster</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+When Saurid Feastmaster enters the battlefield, create a food token for each creature it devoured.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/7.png" num="29">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Elder</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Protective Carnivore</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/8.png" num="23">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5W</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Veteran&apos;s Dive</name>
+			<text>Prevent the next 3 damage that would be dealt to any target this turn. Scry 1</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/9.png" num="34">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Don&apos;t Be a Hero</name>
+			<text>Destroy target attacking creature if that creature is attacking alone.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/10.png" num="9">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Arrant Disbelief</name>
+			<text>Destroy target enchantment. Put a +1/+1 counter on up to one target creature you control.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/11.png" num="1">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rallied Ambush</name>
+			<text>Untap all creatures you control.
+Outfit — If you control three or more creatures that share a creature type, creatures you control get +2/+2 until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/12.png" num="24">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Group Tactics</name>
+			<text>Enchant creature
+Enchanted creature has first strike.
+Outfit — Enchanted creature gets +1/+1 as long as you control three or more creatures that share a creature type.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/13.png" num="12">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Night Watch</name>
+			<text>Enchant creature
+Enchanted creature has defender and can block an additional creature each combat.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/14.png" num="16">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Dire Trilobyte</name>
+			<text>Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/15.png" num="47">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cautious Pteradon</name>
+			<text>Flying
+Cautious Pteradon can only block creatures with flying.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/16.png" num="38">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Vanguard</name>
+			<text>When Cephalid Vanguard dies, untap all creatures you control.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/17.png" num="45">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Navigator</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+{2}{G}: Cephalid Navigator can&apos;t be blocked by more than one creature this turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/18.png" num="43">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fast-Learning Squid</name>
+			<text>Contest — When Fast-Learning Squid enters the battlefield, if an opponent cast a noncreature spell this turn, draw a card.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/19.png" num="51">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Mystic</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Placid Plesiosaur</name>
+			<text>Whenever Placid Plesiosaur deals damage, untap it.
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/20.png" num="61">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Messenger Squid</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+When Messenger Squid enters the battlefield, draw a card for each creature it devoured. For each card drawn this way, discard a card.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/21.png" num="57">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Mystic</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tamed Megalodon</name>
+			<text>Defender
+Contest — Whenever an opponent casts a noncreature spell, Tamed Megalodon loses defender until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/22.png" num="67">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leaping Liopleurodon</name>
+			<text>Devour 2 (As this creature enters, you may sacrifice any number of creatures. This creature enters with twice that many +1/+1 counters on it.)
+{1}{U}: Leaping Liopleurodon gains flying until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/23.png" num="54">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fluster</name>
+			<text>Remove up to two +1/+1 counters from target creature.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/24.png" num="52">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Essence Scatter</name>
+			<text>Counter target creature spell.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/25.png" num="49">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tidal Change</name>
+			<text>Tap or untap target creature. Scry 1.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/26.png" num="68">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Read the Skies</name>
+			<text>Scry 3, then draw a card.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/27.png" num="64">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Exhaust</name>
+			<text>When an opponent casts a spell, sacrifice Exhaust and counter that spell unless its controller pays {3}. If they do, transform Exhaust.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/28.png" num="50">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Sudden Riptide</name>
+			<text>Contest — You may cast Sudden Riptide as though it had flash if an opponent cast a noncreature spell this turn.
+Return target nonland permanent to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/29.png" num="65">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Adaptive Learning</name>
+			<text>Contest — Adaptive Learning costs {2} less to cast if an opponent cast a noncreature spell this turn.
+Draw three cards.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/30.png" num="35">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Adversarial Wisdom</name>
+			<text>Enchant creature
+Enchanted creature has prowess.
+Contest — Whenever an opponent casts a noncreature spell, enchanted creature gets +1/+1 until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/31.png" num="36">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mystic Trough</name>
+			<text>Enchant permanent
+Enchanted permanent&apos;s activated abilities can&apos;t be activated.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/32.png" num="58">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mosquito Hexwright</name>
+			<text>When Mosquito Hexwright enters the battlefield or dies, you may remove a counter from target permanent.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/33.png" num="89">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Starved Dimorphodon</name>
+			<text>Flying
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/34.png" num="98">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Organ Donor</name>
+			<text>When Organ Donor dies, you may have target creature gain indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/35.png" num="91">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Carrionfiend Parasite</name>
+			<text>Bloodletting (Each +1/+1 counter you remove from among creatures you control while casting this spell pays for {1}.)
+{1}{W}: Prevent the next 1 damage that would be dealt to Carrionfiend Parasite</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/36.png" num="73">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rabid Spinosaur</name>
+			<text>Deathtouch
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/37.png" num="94">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blood Funneler</name>
+			<text>{2}, Sacrifice a creature: Put a +1/+1 counter on target creature.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/38.png" num="71">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Game-Trail Stalker</name>
+			<text>Bloodletting (Each +1/+1 counter you remove from among creatures you control while casting this spell pays for {1}.)
+Game-Trail Stalker can&apos;t be blocked by creatures with power 2 or less.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/39.png" num="83">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5B</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Acidic Reprisal</name>
+			<text>Target creature gains deathtouch and indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/40.png" num="69">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Stay Buried</name>
+			<text>Exile target card from a graveyard. You may put a basic Swamp from your hand onto the battlefield tapped.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/41.png" num="99">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Digest</name>
+			<text>Destroy target non-Ooze creature. If that creature is put into a graveyard this way, exile it.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/42.png" num="75">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Memories in the Blood</name>
+			<text>Bloodletting (Each +1/+1 counter you remove from among creatures you control while casting this spell pays for {1}.)
+You cannot spend mana on X.
+You draw X cards and you lose X life.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/43.png" num="87">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>XB</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Corpse Exchange</name>
+			<text>Target player discards a card.
+Return target creature card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/44.png" num="74">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Master&apos;s Gift</name>
+			<text>Target opponent loses 4 life. Put two +1/+1 counters on target creature you control.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/45.png" num="86">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Poisoned Flesh</name>
+			<text>Enchant creature
+When enchanted creature dies, its controller sacrifices a creature.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/46.png" num="93">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mollify</name>
+			<text>Enchant creature
+Enchanted creature is an Ooze and loses all abilities and other creature types.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/47.png" num="88">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Witches&apos; Supplier</name>
+			<text>Flying
+Whenever a creature dealt damage by Witches&apos; Supplier this turn dies, put a +1/+1 counter on Witches&apos; Supplier.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/48.png" num="101">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plague Juggler</name>
+			<text>Menace
+Whenever Plague Juggler becomes blocked, you may remove a +1/+1 counter from a creature you control. If you do, Plague Juggler gains deathtouch until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/49.png" num="92">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Distempered Despoiler</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+Flying
+Distempered Despoiler has haste if it devoured a creature.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/50.png" num="76">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Swarming Grindylows</name>
+			<text>Haste
+A deck can have any number of cards named Swarming Grindylows.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/51.png" num="134">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Enraged Triceratops</name>
+			<text>Double strike
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/52.png" num="112">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Cannibal</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+If Grindylow Cannibal devoured a creature, creatures you control have haste.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/53.png" num="114">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Berserker</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gluttonous Huntbeast</name>
+			<text>Devour 3 (As this creature enters, you may sacrifice any number of creatures. This creature enters with three times that many +1/+1 counters on it.)
+Gluttonous Huntbeast may devour Food as though they were creatures.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/54.png" num="113">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ravine Regent</name>
+			<text>Menace
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/55.png" num="130">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5R</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Measure of a Mind</name>
+			<text>Measure of a Mind deals damage to each player equal to the number of cards in their hand.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/56.png" num="126">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Punish Inaction</name>
+			<text>Punish Inaction deals 2 damage to target player or planeswalker. That player or planeswalker&apos;s controller can&apos;t activate loyalty abilities this turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/57.png" num="128">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Disorienting Blow</name>
+			<text>Disorienting Blow deals 2 damage to target creature. If that creature has a +1/+1 counter on it, it can&apos;t block this turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/58.png" num="109">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Self-Destruct</name>
+			<text>As an additional cost to cast Self-Destruct, sacrifice a creature.
+Destroy target artifact.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/59.png" num="132">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Intimidating Charge</name>
+			<text>Creatures you control gain menace until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/60.png" num="121">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Consumed by Impulse</name>
+			<text>Gain control of target creature until the end of your next turn. Untap it. It loses all abilities until the end of your next turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/61.png" num="105">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Improvised Equipment</name>
+			<text>Enchant creature
+Enchanted creature gets +2/+1 and has menace.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/62.png" num="120">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mob&apos;s Fervor</name>
+			<text>Whenever a creature you control attacks, you may add {R} to your mana pool.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/63.png" num="127">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Kio&apos;los Ambush</name>
+			<text>{3}: Target creature gains flying until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/64.png" num="205">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Coral Astrolabe</name>
+			<text>Coral Astrolabe enters the battlefield tapped.
+{1}, {T}, Sacrifice Coral Astrolabe: Search your library for a basic land card, reveal it, put it onto the battlefield tapped, then shuffle your library.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/65.png" num="196">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Saurid Effigy</name>
+			<text>{T}: Add {R} or {W} to your mana pool.
+Whenever you cast a spell with Devour, you may have Saurid Effigy become a 1/1 red and white Lizard Warrior artifact creature until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/66.png" num="209">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Effigy</name>
+			<text>{T}: Add {G} or {U} to your mana pool.
+Whenever you cast a spell with Devour, you may have Cephalid Effigy become a 1/1 green and blue Cephalid Mystic artifact creature until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/67.png" num="194">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Scarwitch Effigy</name>
+			<text>{T}: Add {W} or {B} to your mana pool.
+Whenever you cast a spell with Devour, you may have Scarwitch Effigy become a 1/1 white and black Insect Cleric creature until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/68.png" num="210">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Effigy</name>
+			<text>{T}: Add {U} or {R} to your mana pool.
+Whenever you cast a spell with Devour, you may have Grindylow Effigy become a 1/1 blue and red Goblin Berserker artifact creature until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/69.png" num="204">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fang Effigy</name>
+			<text>{T}: Add {B} or {G} to your mana pool.
+Whenever you cast a spell with Devour, you may have Fang Effigy become a 1/1 black and green Treefolk Druid artifact creature until end of turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/70.png" num="201">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Rock</name>
+			<text>Equipped creature has &quot;{T}, Unattach Rock: Rock deals damage to any target equal to equipped creature&apos;s power. That player or permanent&apos;s controller gains control of Rock.&quot;
+Equip {1}</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/71.png" num="208">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Dino Hunter&apos;s Kit</name>
+			<text>Equipped creature gets +2/+2 and loses all abilities.
+Equip {2}</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/72.png" num="198">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Saurid Village</name>
+			<text>Devour 1 (As that creature enters, you may sacrifice any number of creatures. That creature enters with that many +1/+1 counters on it.)
+{T}: Add {W} to your mana pool. If Saurid Village devoured a creature, add {R} to your mana pool instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/73.png" num="222">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Palace</name>
+			<text>Devour 1 (As that creature enters, you may sacrifice any number of creatures. That creature enters with that many +1/+1 counters on it.)
+{T}: Add {U} to your mana pool. If Cephalid Palace devoured a creature, add {G} to your mana pool instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/74.png" num="214">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Scarwitch Hovel</name>
+			<text>Devour 1 (As that creature enters, you may sacrifice any number of creatures. That creature enters with that many +1/+1 counters on it.)
+{T}: Add {B} to your mana pool. If Scarwitch Hovel devoured a creature, add {W} to your mana pool instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/75.png" num="223">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Bight</name>
+			<text>Devour 1 (As that creature enters, you may sacrifice any number of creatures. That creature enters with that many +1/+1 counters on it.)
+{T}: Add {R} to your mana pool. If Grindylow Bight devoured a creature, add {U} to your mana pool instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/76.png" num="218">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Fang Yurt</name>
+			<text>Devour 1 (As that creature enters, you may sacrifice any number of creatures. That creature enters with that many +1/+1 counters on it.)
+{T}: Add {G} to your mana pool. If Fang Yurt devoured a creature, add {B} to your mana pool instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/77.png" num="216">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Fang Mystic</name>
+			<text>{T}: Add one mana of any color. Activate only if Fang Mystic is a merged permanent.
+Commune {G} ({G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/78.png" num="153">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Coniferous Visionary</name>
+			<text>When Coniferous Visionary enters the battlefield, draw a card.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/79.png" num="144">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bio Ovate</name>
+			<text>When Bio Ovate enters the battlefield, you may discard a card. If you don&apos;t, mill three cards.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/80.png" num="142">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rogue Jelly</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+Reach</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/81.png" num="164">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fang Mentor</name>
+			<text>Whenever a component merges with a creature you control, create a food token.
+Commune {2}{G} ({2}{G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/82.png" num="152">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grazing Stegosaurus</name>
+			<text>Trample
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/83.png" num="156">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nesting Matron</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+Trample</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/84.png" num="161">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Apex Predator</name>
+			<text>Apex Predator can&apos;t be blocked by creatures with power 2 or less.
+Chase 2 (Whenever this creature attacks, the defending player may have it lose all abilities until end of turn. If they do, put two +1/+1 counters on this creature.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/85.png" num="138">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5G</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fang Enforcer</name>
+			<text>Fang Enforcer gets +1/+1 for each component merged with it.
+Commune {5}{G} ({5}{G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/86.png" num="150">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>5G</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Serene Landscape</name>
+			<text>Prevent all combat damage that would be dealt by creatures that aren&apos;t merged.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/87.png" num="165">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bear Necessities</name>
+			<text>Target creature gets +2/+2 until end of turn. If that creature has no abilities, it gets +4/+4 until end of turn instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/88.png" num="141">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Acclimate</name>
+			<text>Destroy target artifact or enchantment.
+Draw a card.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/89.png" num="137">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Gift of the Lines</name>
+			<text>Merge target creature card in your graveyard under target creature. If that component would leave the battlefield, exile it instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/90.png" num="155">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Exhausting Bout</name>
+			<text>Target creature you control fights target creature you don&apos;t control. Tap those creatures.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/91.png" num="148">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Recycling</name>
+			<text>Return target creature or land card from your graveyard to your hand.
+You may play an additional land this turn.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/92.png" num="162">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Field Dressing</name>
+			<text>Enchant creature
+As Field Dressing enters the battlefield, you may sacrifice any number of creatures. This permanent enters the battlefield with that many charge counters on it.
+Enchanted creature gets +1/+1 for each charge counter on Field Dressing.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/93.png" num="154">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Worldly Musings</name>
+			<text>When Worldly Musings enters the battlefield, scry 2.
+{2}: Exile a component merged with target permanent. Return it to its owner&apos;s hand at the beginning of the next end step.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/94.png" num="170">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Veteran Stalker</name>
+			<text>When Veteran Stalker enters the battlefield, create a 1/1 white Lizard Warrior creature token.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/95.png" num="33">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plowshares to Swords</name>
+			<text>Create two 2/2 white Dinosaur tokens.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/96.png" num="21">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cult of Personality</name>
+			<text>Create two 1/1 white Lizard Warrior tokens.
+Outfit — If you control three or more creatures that share a creature type, create four of those tokens instead.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/97.png" num="5">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Compsagnathus Ambush</name>
+			<text>Create two 1/1 red Dinosaur creature tokens.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/98.png" num="104">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Toxic Symbiote</name>
+			<text>{B}: Toxic Symbiote gains deathtouch until end of turn.
+When Toxic Symbiote dies, create two 1/1 black Ooze creature tokens.</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/99.png" num="168">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Trained Carrier</name>
+			<text>Flying
+Outfit — Whenever Trained Carrier attacks, if you control three or more creatures that share a creature type, you may have another attacking creature gain flying until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/100.png" num="32">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Brave</name>
+			<text>First strike
+When Saurid Brave dies, Scry 2</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/101.png" num="27">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tenuous Battlement</name>
+			<text>Defender, Double strike
+When Tenuous Battlement dies, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/102.png" num="181">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wall</type>
+				<maintype>Creature</maintype>
+				<manacost>RW</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Primal Warden</name>
+			<text>Whenever a creature with no abilities enters the battlefield under your control, you may gain 2 life.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/103.png" num="22">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Commander</name>
+			<text>Outfit — As long as you control three or more creatures that share a creature type, attacking and blocking creatures you control get +1/+1.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/104.png" num="28">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kio&apos;los Watcher</name>
+			<text>Bloodletting (Each +1/+1 counter you remove from among creatures you control while casting this spell pays for {1}.)
+Flying, vigilance</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/105.png" num="14">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Diplomatic Relations</name>
+			<text>Put target artifact or enchantment on the bottom of its owner&apos;s library. Its controller may draw a card.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/106.png" num="6">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Planned Ambush</name>
+			<text>For each creature attacking you, create a 1/1 white Lizard Warrior creature token that&apos;s blocking that creature. Exile those tokens at the beginning of the next end step.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/107.png" num="20">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nurse Back to Health</name>
+			<text>Exile target creature card from your graveyard that shares a creature type with a creature you control. At the beginning of your next upkeep, return it to the battlefield. It gains haste until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/108.png" num="17">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Clean Slate</name>
+			<text>Enchant creature
+Enchanted creature loses all abilities.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/109.png" num="4">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Domesticated Defense</name>
+			<text>Devour 2 (As that creature enters, you may sacrifice any number of creatures. That creature enters with twice that many +1/+1 counters on it.)
+{2}{W}: Create a 2/2 white Dinosaur creature token. You may move a +1/+1 counter from Domesticated Defense onto that creature.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/110.png" num="8">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Bottom Feeder</name>
+			<text>Bottom Feeder can&apos;t be blocked.
+When Bottom Feeder dies, target creature an opponent controls doesn&apos;t untap during its controller&apos;s next untap step.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/111.png" num="37">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Looter</name>
+			<text>{T}: Target player draws a card, then discards a card.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/112.png" num="42">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Darting Bitefish</name>
+			<text>Flash
+Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/113.png" num="46">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Preparation</name>
+			<text>The next sorcery card you cast this turn can be cast as though it had flash.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/114.png" num="62">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dissolve</name>
+			<text>Counter target spell. Scry 1</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/115.png" num="48">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Natural Rewards</name>
+			<text>Draw a card for each creature with no abilities on the battlefield.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/116.png" num="59">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Swirling Undercurrent</name>
+			<text>Exile up to three target creatures. Return them to the battlefield under their owners&apos; control at the beginning of the next end step.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/117.png" num="66">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Memory Heist</name>
+			<text>Contest — Whenever an opponent casts a noncreature spell, that player puts the top three cards of his or her library into his or her graveyard.
+{1}{U}, Sacrifice Memory Heist: Return target instant or sorcery from your graveyard to your hand.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/118.png" num="56">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hypnotic Parasite</name>
+			<text>Enchant creature
+You control enchanted creature.
+If enchanted creature would be devoured, it counts as two creatures instead of one.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/119.png" num="183">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3GU</manacost>
+				<cmc>5</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Adolescent Scarwitch</name>
+			<text>Flying
+Lifelink</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/120.png" num="70">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Freshly Slaughtered Prey</name>
+			<text>Freshly Slaughtered Prey can&apos;t block.
+Whenever a Dinosaur dies, if Freshly Slaughtered Prey is in your graveyard, you may return Freshly Slaughtered Prey from your graveyard to the battlefield. If you don&apos;t, create a food token.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/121.png" num="81">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frothing Daggerclaw</name>
+			<text>Devour 2 (As this creature enters, you may sacrifice any number of creatures. This creature enters with twice that many +1/+1 counters on it.)
+When Frothing Daggerclaw enters the battlefield, each player loses life equal to the number of creatures it devoured.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/122.png" num="82">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fang Agitator</name>
+			<text>{T}: Target player loses X life and you gain X life where X is the number of components merged with Fang Agitator.
+Commune {2}{B} ({2}{B}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/123.png" num="80">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scarwitch Reaper</name>
+			<text>Flying
+Whenever another creature dies, you may put a +1/+1 counter on Scarwitch Reaper.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/124.png" num="96">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Witch&apos;s Edict</name>
+			<text>Target player sacrifices a nontoken creature.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/125.png" num="102">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Venomous Spore Cloud</name>
+			<text>All creatures get -X/-X until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/126.png" num="100">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>X1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Draw the Scavengers</name>
+			<text>Sacrifice a creature, then create a 1/2 black Dinosaur creature token for each +1/+1 counter on that creature.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/127.png" num="79">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bloody Portents</name>
+			<text>Whenever you remove one or more +1/+1 counters from among creatures you control, you may pay {1}. If you do, Scry 1</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/128.png" num="72">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Scarwitch Revival</name>
+			<text>Whenever a creature an opponent controls dies, you may gain 1 life.
+{2}{W}{B}, Pay 7 life, Sacrifice Scarwitch Revival: Return target creature card from your graveyard to the battlefield.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/129.png" num="173">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Living Hemorrhage</name>
+			<text>Bloodletting (Each +1/+1 counter you remove from among creatures you control while casting this spell pays for {1}.)
+Menace
+Living Hemorrhage enters the battlefield with a number of +1/+1 counters equal to the amount of +1/+1 counters used to pay for it.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/130.png" num="85">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pyrosaur</name>
+			<text>{R}: Pyrosaur gets +1/+0 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/131.png" num="129">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Domri&apos;s Partner</name>
+			<text>Other Dinosaur creatures you control get +1/+0.
+Whenever another Dinosaur enters the battlefield under your control, you may have it gain haste until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/132.png" num="110">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Viashino Heretic</name>
+			<text>{1}{R}, {T}: Destroy target artifact. Viashino Heretic deals damage to that artifact&apos;s controller equal to the artifact&apos;s converted mana cost.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/133.png" num="135">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Earth-Shaker</name>
+			<text>Devour 2 (As this creature enters, you may sacrifice any number of creatures. This creature enters with twice that many +1/+1 counters on it.)
+When Earth-Shaker enters the battlefield, creatures without flying your opponents control can&apos;t block this turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/134.png" num="111">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Storm the Beach</name>
+			<text>Target creature gets +X/+0 until end of turn, where X is the number of attacking creatures.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/135.png" num="133">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lucky Strike</name>
+			<text>Lucky Strike deals 2 damage to each untapped creature.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/136.png" num="123">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Brute-force Collaboration</name>
+			<text>Discard a card, then exile the top three cards of your library. Until end of turn, you may play cards exiled this way.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/137.png" num="103">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Marooned</name>
+			<text>Tap all lands target player controls. Those lands don&apos;t untap during that player&apos;s next untap step.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/138.png" num="125">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Die Fired</name>
+			<text>Whenever a tapped creature you control dies, Die Fired deals 1 damage to any target.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/139.png" num="107">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Trader</name>
+			<text>Contest — Whenever an opponent casts a noncreature spell, Cephalid Trader gets +1/+1 and gains hexproof until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/140.png" num="143">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fang Lord</name>
+			<text>Merged creatures you control get +1/+1.
+Commune {1}{G} ({1}{G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/141.png" num="151">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Domri&apos;s Mount</name>
+			<text>Other Dinosaur creatures you control get +0/+1.
+Whenever another Dinosaur you control becomes blocked, you may have it gain trample until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/142.png" num="145">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fang Aggressor</name>
+			<text>Merged creatures you control have trample.
+Commune {4}{G} ({4}{G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/143.png" num="149">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Hatchling Guardian</name>
+			<text>When Hatchling Guardian enters the battlefield, create two 2/1 green Dinosaur creature tokens.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/144.png" num="157">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5G</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Doyouthinkhesaurus</name>
+			<text>Devour 3 (As this creature enters, you may sacrifice any number of creatures. This creature enters with three times that many +1/+1 counters on it.)
+Trample</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/145.png" num="146">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>6G</manacost>
+				<cmc>7</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Walk It Off</name>
+			<text>Target creature gains indestructible until end of turn. You may put a land card from your hand onto the battlefield.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/146.png" num="169">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Awaken the Lines</name>
+			<text>For each component merged with a creature you control, create a 1/1 black Ooze creature token.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/147.png" num="140">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Miming Slime</name>
+			<text>Create an X/X green Ooze creature token, where X is the greatest power among creatures you control.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/148.png" num="160">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Arboreal Ascent</name>
+			<text>Creatures you control have reach.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/149.png" num="139">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fang Communist</name>
+			<text>When Fang Communist dies merge each of its components with another creature you control.
+Commune {B}{G} ({B}{G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/150.png" num="179">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lost Scroll</name>
+			<text>{1}, {T}, Sacrifice Lost Scroll: Exile a card from your hand face down. Draw a card. Then put the exiled card on top of your library.
+As long as Lost Scroll is in your graveyard, you have no maximum hand size.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/151.png" num="206">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Volcanic Didgeridoo</name>
+			<text>{R}{W}, {T}, Exile a creature you control until end of turn: Untap all creatures you control. Those creatures get +0/+2 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/152.png" num="213">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Coral Fortification</name>
+			<text>Contest — Whenever an opponent casts a noncreature spell, you may pay {G}. If you do, create a 0/1 blue Polyp creature token with defender.
+{U}, Sacrifice a Polyp: Target permanent doesn&apos;t untap during its controller&apos;s next untap step.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/153.png" num="197">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nested Cauldron</name>
+			<text>{2}, Remove a +1/+1 counter from a creature you control: Gain 1 life for each {W} spent to pay for this ability, target opponent loses 1 life for each {B} spent to pay for this ability.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/154.png" num="207">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Flotilla</name>
+			<text>Grindylow Flotilla&apos;s power is equal to the total power of creatures tapped to crew it this turn.
+Grindylow Flotilla&apos;s toughness is equal to the total number of creatures tapped to crew it this turn.
+Crew 0 (Tap any number of creatures you control with total power 0 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/155.png" num="175">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cloak of Slime</name>
+			<text>Equipped creature gains deathtouch.
+When equipped creature dies, merge it under target creature. If that component would leave the battlefield, exile it instead.
+Equip {B}{G}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/156.png" num="195">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fullered Athame</name>
+			<text>Equipped creature gets +1/+0 and gains lifelink.
+Equip {1}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/157.png" num="203">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Flinthead Spear</name>
+			<text>Equipped creature has first strike and reach.
+Equip {2}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/158.png" num="202">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Dinoskin Jacket</name>
+			<text>Equipped creature has vigilance and &quot;Sacrifice Dinoskin Jacket: This creature gains hexproof until end of turn.&quot;
+Equip {2}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/159.png" num="199">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Great Valley</name>
+			<text>When The Great Valley enters the battlefield, create a food token.
+{T}: Add one mana of any color to your mana pool. Spend this mana only to cast a Dinosaur spell.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/160.png" num="217">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Unstable Fault</name>
+			<text>{T}: Add {C} to your mana pool.
+{2}, {T}, Sacrifice Unstable Fault: Destroy target nonbasic land. If that land has any +1/+1 counters on it, that land&apos;s controller may distribute them among any number of creatures he or she controls.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/161.png" num="225">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Starcatcher</name>
+			<text>Flying
+When Cephalid Starcatcher enters the battlefield create a blue 0/1 Polyp creature token with defender and &quot;Sacrifice Polyp: Move any counters attached to Polyp to another target creature you control.&quot; Put a flying counter on it.</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/162.png" num="44">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Mystic</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Fieldhand</name>
+			<text>Whenever one or more Dinosaur attacks, you may untap target Plains.
+{W}, {T}: Target Dinosaur attacks or blocks this turn if able.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/163.png" num="30">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saurid Hero</name>
+			<text>Double strike
+Outfit — As long as you control three or more creatures that share a creature type, Saurid Hero has indestructible.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/164.png" num="192">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Discipline</name>
+			<text>Vigilance
+Your opponents can&apos;t cast spells during your turn.
+When Discipline is put into a graveyard from anywhere, shuffle it into its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/165.png" num="7">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leyline of Liberation</name>
+			<text>If Leyline of Liberation is in your opening hand, you may begin the game with it on the battlefield.
+{1}{W}: Exile target creature with no abilities you control. Return it to the battlefield under its owner&apos;s control at the beginning of the next end step.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/166.png" num="15">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Jolly Cooperation</name>
+			<text>Each creature you control gets +1/+1 for each other creature you control that shares a creature type with it.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/167.png" num="13">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Buddy System</name>
+			<text>Destroy each creature unless it shares a creature type with another creature you control.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/168.png" num="3">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Hedge-Mage</name>
+			<text>Contest — Whenever an opponent casts a noncreature spell, scry X where X is that spell&apos;s converted mana cost.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/169.png" num="41">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Mystic</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cephalid Grappler</name>
+			<text>You may choose not to untap Cephalid Grappler during your untap step.
+{T}: Tap target creature. It loses all abilities and doesn&apos;t untap during its controller&apos;s untap step for as long as Cephalid Grappler remains tapped.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/170.png" num="40">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cephalid Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Prudence</name>
+			<text>Flash
+When Prudence enters the battlefield, you may draw cards equal to the number of tapped lands an opponent controls. If you do, discard half that many, rounded up.
+When Prudence is put into a graveyard from anywhere, shuffle it into its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/171.png" num="63">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mimicry</name>
+			<text>Cast Mimicry as a copy of target spell or ability.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/172.png" num="193">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Leyline of Sabotage</name>
+			<text>If Leyline of Sabotage is in your opening hand, you may begin the game with it on the battlefield.
+Whenever a creature you control with no abilities deals damage to an opponent, you may draw a card.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/173.png" num="55">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Overtax</name>
+			<text>For each noncreature card in target opponent&apos;s graveyard, exile target permanent. Return it to the battlefield under its owner&apos;s control at the beginning of the next end step.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/174.png" num="60">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Scarwitch Oracle</name>
+			<text>Spells you cast have bloodletting. (Each +1/+1 counter you remove from among creatures you control while casting this spell pays for {1}.)
+Whenever you cast a spell, you lose X life where X is the number of counters used to pay for it. If you lose 3 or more life this way, draw a card.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/175.png" num="95">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Necrotic Ooze</name>
+			<text>As long as Necrotic Ooze is on the battlefield, it has all activated abilities of all creature cards in all graveyards.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/176.png" num="90">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Doom</name>
+			<text>Menace
+Whenever Doom deals combat damage to a player, destroy all creatures with counters on them that you and that player control.
+When Doom is put into a graveyard from anywhere, shuffle it into its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/177.png" num="77">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sap Essence</name>
+			<text>Destroy target creature or planeswalker. Then if that permanent had any +1/+1 counters on it, put that many +1/+1 counters on a creature you control.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/178.png" num="189">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3W/B</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Leyline of Return</name>
+			<text>If Leyline of Return is in your opening hand, you may begin the game with it on the battlefield.
+You may cast creature cards with no abilities from your graveyard. If you do, that creature enters the battlefield tapped.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/179.png" num="84">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Doom Laid Bare</name>
+			<text>Target opponent discards a card at random.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/180.png" num="78">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Strategist</name>
+			<text>{1}{R}: Target Goblin you control gains crew X (Tap any number of creatures you control with total power X or more: This permanent becomes a creature until end of turn.) and &quot;This creature gets +X/+X where X is the total power of creatures crewing it.&quot; (Tap any number of creatures you control with total power X or more: This Goblin becomes an artifact creature until end of turn.)</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/181.png" num="118">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Impetus</name>
+			<text>Haste
+Tapped creatures you control can block as though they were untapped.
+When Impetus is put into a graveyard from anywhere, shuffle it into its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/182.png" num="119">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dimorphodon Matriarch</name>
+			<text>Flying
+Devour 2
+{2}{R}: Target creature with power less than Dimorphodon Matriarch&apos;s gains flying until end of turn. At end of turn, that creature&apos;s controller sacrifices it unless it dealt combat damage to a creature this turn. Use this ability only before the declare attackers step.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/183.png" num="108">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5R</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Magmatic Pitfall</name>
+			<text>Magmatic Pitfall deals 3 damage divided as you choose among any number of targets. If a creature or planeswalker dealt damage this way would die this turn, exile it instead.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/184.png" num="124">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Leyline of Mirage</name>
+			<text>If Leyline of Mirage is in your opening hand, you may begin the game with it on the battlefield.
+Whenever a creature with no abilities enters the battlefield under your control, create a token that&apos;s a copy of that creature. It gains haste. Exile it at the beginning of the next end step.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/185.png" num="122">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Scupper the Mind</name>
+			<text>Discard any number of cards. If you do, draw that may cards. Then, each opponent discards that many cards and draws that many cards minus one.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/186.png" num="131">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Slime Supplicant</name>
+			<text>Slime Supplicant enters the battlefield with X +1/+1 counters on it.
+{1}, {T}, Remove a +1/+1 counter from Slime Supplicant: Add {B} or {G} to your mana pool.
+{B}, {T}, Remove a +1/+1 counter from Slime Supplicant: Create a 1/1 black Ooze creature token.
+{G}, {T}, Remove a +1/+1 counter from Slime Supplicant: A component merged with target creature you control merges with Slime Supplicant.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/187.png" num="191">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>XB/G</manacost>
+				<cmc>1</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tazox, Hyant&apos;s Son</name>
+			<text>When Tazox, Hyant&apos;s Son enters the battlefield, you may return target card in your graveyard to your hand.
+Ooze creatures you control get +1/+1.
+{1}{G}, Exile Tazox, Hyant&apos;s Son from your graveyard: Ooze creatures you control gain indestructible until end of turn. Return him to the battlefield transformed at the beginning of your next upkeep.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/188.png" num="166">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Treefolk</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Evolution</name>
+			<text>Reach
+Whenever you&apos;re dealt damage, you may put that many +1/+1 counters on target creature you control.
+When Evolution is put into a graveyard from anywhere, shuffle it into its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/189.png" num="147">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Territorial Regent</name>
+			<text>Devour 1 (As this creature enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)
+When Territorial Regent enters the battlefield, for each creature it devoured, destroy target noncreature permanent.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/190.png" num="167">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5G</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leyline of Growth</name>
+			<text>If Leyline of Growth is in your opening hand, you may begin the game with it on the battlefield.
+Creatures you control with no abilities get +2/+2.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/191.png" num="158">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Revenge of the Ooze</name>
+			<text>As an additional cost to cast Revenge of the Ooze, return X lands you control to your hand.
+Creatures you control get +X/+X and gain trample until end of turn.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/192.png" num="163">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>X1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sozok, Scarwitch Progenitor</name>
+			<text>Flying, lifelink, devour 2 (As this creature enters, you may sacrifice any number of creatures. This creature enters with twice that many +1/+1 counters on it.)
+{W}{B}, Remove seven +1/+1 counters from among creatures you control: Put target creature card from a graveyard onto the battlefield under your control. That creature is a Vampire in addition to its other types.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/193.png" num="174">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Insect Vampire Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>3WB</manacost>
+				<cmc>5</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aberran, Fang Hyant</name>
+			<text>You may activate commune abilities any time you could cast an instant.
+Whenever a merged creature you control dies, create an X/X green ooze creature token where X is the number of components merged with that creature.
+Commune {2}{B}{G} ({2}{B}{G}: Merge this card under target creature. If this component would leave the battlefield, exile it instead. Commune only from your graveyard and only as a sorcery.)</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/194.png" num="178">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Treefolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blind Qal&apos;rün, the Obscured</name>
+			<text>Flying, shroud
+You may look at each player&apos;s hand and at the top card of each player&apos;s library. (You may do this at any time.)</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/195.png" num="182">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Cephalid Mystic</type>
+				<maintype>Creature</maintype>
+				<manacost>1GU</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>0/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Eskarl, Inscensed Warleader</name>
+			<text>Each creature you control with a +1/+1 counter on it is a Warrior in addition to its other types.
+{R}{W}: Put a +1/+1 counter on target creature. Then if that creature has no other +1/+1 counters on it, draw a card.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/196.png" num="180">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Lizard Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tamiyo&apos;s Pop-up Bestiary</name>
+			<text>Whenever a creature attacks you or a planeswalker you control, you may pay {2}. If you do, create a token that&apos;s a copy of that creature except it has no abilities. That token blocks that creature if able.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/197.png" num="212">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Domri&apos;s Staff</name>
+			<text>Dinosaur spells you cast cost {1} less to cast.
+{2}, {T}: Search your library for a Dinosaur card and reveal that card. Shuffle your library, then put that card on top of it.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/198.png" num="200">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Shield of the Auritas</name>
+			<text>When Shield of the Auritas enters the battlefield, choose a card type. (Artifact, creature, enchantment, instant, land, planeswalker, sorcery, and tribal are card types.)
+Equipped creature has protection from the chosen card type. (This permanent can&apos;t be targeted, dealt damage, enchanted, or equipped by anything with that card type.)
+Equip {3}</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/199.png" num="211">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Venerated Volcano</name>
+			<text>({T}: Add {R} or {W} to your mana pool.)
+Venerated Volcano enters the battlefield tapped unless you control two or more basic lands.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/200.png" num="226">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Mountain Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Deep-Sea Dominion</name>
+			<text>({T}: Add {G} or {U} to your mana pool.)
+Deep-Sea Dominion enters the battlefield tapped unless you control two or more basic lands.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/201.png" num="215">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Forest Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Remote Roost</name>
+			<text>({T}: Add {W} or {B} to your mana pool.)
+Remote Roost enters the battlefield tapped unless you control two or more basic lands.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/202.png" num="221">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Plains Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Populated Peninsula</name>
+			<text>({T}: Add {U} or {R} to your mana pool.)
+Populated Peninsula enters the battlefield tapped unless you control two or more basic lands.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/203.png" num="219">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Island Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sheltered Swale</name>
+			<text>({T}: Add {B} or {G} to your mana pool.)
+Sheltered Swale enters the battlefield tapped unless you control two or more basic lands.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/204.png" num="224">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Swamp Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Primordial Nexus</name>
+			<text>Primordial Nexus enters the battlefield tapped
+{1}, {T}: Add one mana of any color to your mana pool.
+{5}, {T}, Exile Primordial Nexus and a legendary creature you control: End the turn. This ability can&apos;t be countered.</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/205.png" num="220">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Ascetic Cleansing</name>
+			<text>Put all artifacts and enchantments on the bottom of their owners&apos; libraries. Scry X, where X is the number of cards put into players&apos; libraries this way.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/206.png" num="2">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Celestial Fortune</name>
+			<text>Contest — Each player shuffles his or her hand and graveyard into his or her library, then draws seven cards. If an opponent cast a noncreature spell this turn, shuffle Celestial Fortune into its owner&apos;s library.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/207.png" num="39">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>5U</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sozok&apos;s Hunger</name>
+			<text>Destroy all creatures without counters on them. For each +1/+1 counter among permanents your opponents control, that permanent&apos;s controller loses 1 life, then removes that counter. You gain life equal to the life lost this way.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/208.png" num="97">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Volcano&apos;s Blessing</name>
+			<text>Whenever a spell or ability would add mana to a player&apos;s mana pool, it adds twice as much of that mana instead.
+Whenever mana empties from a player&apos;s mana pool, Volcano&apos;s Blessing deals damage to that player equal to the amount of mana lost.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/209.png" num="136">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4R</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Living Leyline</name>
+			<text>Flash
+When Living Leyline enters the battlefield create a number of 1/1 black Ooze creature tokens equal to the number of lands you control.
+Whenever an Ooze you control dies, exile it instead. When you do, you may return target card from your graveyard to your hand.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/210.png" num="159">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Ultimoss</name>
+			<text>Vigilance
+{T}: Add {W}{B}{G}.
+Whenever a creature is tapped for mana, you may put a +1/+1 counter on it.
+Whenever a +1/+1 counter is removed from a creature, create a 1/1 green Saproling creature token.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/211.png" num="188">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Fungus</type>
+				<maintype>Creature</maintype>
+				<manacost>3WBG</manacost>
+				<cmc>6</cmc>
+				<colors>WBG</colors>
+				<coloridentity>WBG</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Mimeoplasm</name>
+			<text>As The Mimeoplasm enters the battlefield, you may exile two creature cards from graveyards. If you do, it enters the battlefield as a copy of one of those cards with a number of additional +1/+1 counters on it equal to the power of the other card.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/212.png" num="186">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>2BGU</manacost>
+				<cmc>5</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Archocian</name>
+			<text>Whenever The Archocian is dealt damage, you may add that much mana in any combination of {R}, {W}, and/or {U} to your mana pool.
+{R}: The Archocian gets +1/+0 until end of turn.
+{W}: The Archocian gets +0/+1 until end of turn.
+{U}: The Archocian gets gets +1/-1 or -1/+1 until end of turn.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/213.png" num="184">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Salamander</type>
+				<maintype>Creature</maintype>
+				<manacost>1URW</manacost>
+				<cmc>4</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Auritas</name>
+			<text>Defender, The Auritas can block any number of creatures.
+Whenever The Auritas blocks a creature, choose one —
+• Scry 1.
+• Gain 1 life.
+• Creatures blocked by The Auritas don&apos;t untap during their controller&apos;s next untap step. Choose only if The Auritas blocked two or more creatures.
+• The Auritas loses defender until the end of your next turn. Choose only if The Auritas blocked three or more creatures.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/214.png" num="185">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Nautilus</type>
+				<maintype>Creature</maintype>
+				<manacost>2GUR</manacost>
+				<cmc>5</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>8/13</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Solaraptor</name>
+			<text>Flying, lifelink, haste
+At the beginning of your upkeep/end step, if The Solaraptor is in your graveyard, choose a creature in your graveyard. You may cast that card. If you don&apos;t, exile that card.</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/215.png" num="187">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Phoenix</type>
+				<maintype>Creature</maintype>
+				<manacost>1RWB</manacost>
+				<cmc>4</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crowd Follower // Golem-Skin Gauntlets</name>
+			<text>When Crowd Follower enters the battlefield, you may attach any number of equipment you control to it.
+
+---
+
+Equipped creature gets +1/+0 for each Equipment attached to it.
+Equip {2}</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/216.png" num="106">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Berserker // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>1R // 1</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Pioneer // Viridian Longbow</name>
+			<text>Prowess
+
+---
+
+Equipped creature has &quot;{T}: This creature deals 1 damage to any target.&quot;
+Equip {3}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/217.png" num="190">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Shaman // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/R // 1</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Interrogator // Haunted Cloak</name>
+			<text>Menace, first strike
+
+---
+
+Equipped creature has vigilance, trample, and haste.
+Equip {1}</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/218.png" num="115">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Berserker // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>3R // 3</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Wavemaster // Rogue&apos;s Gloves</name>
+			<text>Flying
+This creature can block only creatures with flying.
+
+---
+
+Whenever equipped creature deals combat damage to a player, you may draw a card.
+Equip {2}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/219.png" num="53">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Shaman // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>2U // 2</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Planner // Explorer&apos;s Scope</name>
+			<text>Haste, menace
+
+---
+
+Whenever equipped creature attacks, look at the top card of your library. If it&apos;s a land card, you may put it onto the battlefield tapped.
+Equip {1}</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/220.png" num="116">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Shaman // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>1R // 1</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mindbent Grindylow // Whispersilk Cloak</name>
+			<text>Hexproof
+
+---
+
+Equipped creature can&apos;t be blocked and has shroud.
+Equip {2}</text>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/MUR-files/img/221.png" num="177">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Berserker // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR // 3</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Komn, Insatiable Voyager // Trailblazer&apos;s Boots</name>
+			<text>Haste, Prowess
+Whenever an Equipment you control enters, you may attach it to target creature you control.
+
+---
+
+Equipped creature has nonbasic landwalk.
+Equip {2}</text>
+			<set rarity="rare" picurl="https://super-ashura.github.io/sets/MUR-files/img/222.png" num="176">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Legendary Creature — Goblin Berserker // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>2UR // 2</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Domri, Dinospeaker</name>
+			<text>[+1]: Exile the top three cards of your library face-down. You may look at and play land and creature cards exiled this way.
+[-2]: Until your next turn, you may cast creature spells as though they had flash.
+[-7]: You get an emblem with &quot;At the beginning of your upkeep, reveal the top card of your library. If it&apos;s a creature card, put it onto the battlefield. That creature gains haste until end of turn.&quot;</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/223.png" num="172">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Planeswalker — Domri</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2RG</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Tamiyo, Stranded Scholar</name>
+			<text>[+1]: Until the end of your next turn, whenever Tamiyo, Stranded Scholar takes damage, you may draw that many cards.
+[-3]: Tap all creatures target player controls. Those creatures don&apos;t untap during that player&apos;s next untap step.
+[-7]: You get an emblem with &quot;Creatures without flying can&apos;t attack.&quot;</text>
+			<set rarity="mythic" picurl="https://super-ashura.github.io/sets/MUR-files/img/224.png" num="171">MUR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Planeswalker — Tamiyo</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>3WU</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Grindylow Scout // Bonesplitter</name>
+			<text>Exile this card from your graveyard: You may cast this card&apos;s prepared spell. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
+
+---
+
+Equipped creature gets +2/+0.
+Equip {1}</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/MUR-files/img/225.png" num="117">MUR</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Goblin Scout // Artifact — Equipment</type>
+				<maintype>Creature</maintype>
+				<manacost>R // 1</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
