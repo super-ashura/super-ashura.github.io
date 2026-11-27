@@ -1,0 +1,1226 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "CA01 — Motobug",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/0.png"
+			}
+		},
+		{
+			"name": "CW01 — Flybot767",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Artifact Creature — Bird",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/1.png"
+			}
+		},
+		{
+			"name": "CW02 — Flicky",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Bird",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/2.png"
+			}
+		},
+		{
+			"name": "CW03 — Sparkle",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Robot",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/3.png"
+			}
+		},
+		{
+			"name": "CW04 — Slicer",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/4.png"
+			}
+		},
+		{
+			"name": "CW05 — Ball Hog",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Boar",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/5.png"
+			}
+		},
+		{
+			"name": "CW06 — Balkiry",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Bird",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/6.png"
+			}
+		},
+		{
+			"name": "CW07 — Clucker",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Bird",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/7.png"
+			}
+		},
+		{
+			"name": "CW08 — Butterdroid",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/8.png"
+			}
+		},
+		{
+			"name": "CU01 — Crabmeat",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Artifact Creature — Crab",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/9.png"
+			}
+		},
+		{
+			"name": "CU02 — Octus",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact Creature — Octopus",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/10.png"
+			}
+		},
+		{
+			"name": "CU03 — Chopper",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact Creature — Fish",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/11.png"
+			}
+		},
+		{
+			"name": "CU04 — Turtloids",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Creature — Turtle",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/12.png"
+			}
+		},
+		{
+			"name": "CU05 — Crawl",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Creature — Crab",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/13.png"
+			}
+		},
+		{
+			"name": "CB01 — Mega Chopper",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Artifact Creature — Fish",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/14.png"
+			}
+		},
+		{
+			"name": "CB02 — Caterkiller",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/15.png"
+			}
+		},
+		{
+			"name": "CB03 — Batbot",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Artifact Creature — Bat",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/16.png"
+			}
+		},
+		{
+			"name": "CB04 — Hyudoro",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Spirit",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/17.png"
+			}
+		},
+		{
+			"name": "CB05 — Madmole",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Mole",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/18.png"
+			}
+		},
+		{
+			"name": "CB06 — Grounder",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Mole",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/19.png"
+			}
+		},
+		{
+			"name": "CR01 — Asteron",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Artifact Creature — Starfish",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/20.png"
+			}
+		},
+		{
+			"name": "CR02 — Gohla",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact Creature — Orb",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/21.png"
+			}
+		},
+		{
+			"name": "CR03 — Rock'n",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact Creature — Elemental",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/22.png"
+			}
+		},
+		{
+			"name": "CR04 — Roller",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact Creature — Armadillo",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/23.png"
+			}
+		},
+		{
+			"name": "CR05 — Blaster",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/24.png"
+			}
+		},
+		{
+			"name": "CR06 — Buggernaut",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/25.png"
+			}
+		},
+		{
+			"name": "CG01 — Newtron (Ambush)",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Artifact Creature — Lizard",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/26.png"
+			}
+		},
+		{
+			"name": "CG02 — Newtron (Assault)",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Artifact Creature — Lizard",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/27.png"
+			}
+		},
+		{
+			"name": "CG03 — RhinoBot",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Artifact Creature — Rhino",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/28.png"
+			}
+		},
+		{
+			"name": "CG04 — Mushmeanie",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Artifact Creature — Fungus",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/29.png"
+			}
+		},
+		{
+			"name": "CG05 — Bloominator",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Artifact Creature — Plant",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/30.png"
+			}
+		},
+		{
+			"name": "CG06 — Coconuts",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Artifact Creature — Monkey",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/31.png"
+			}
+		},
+		{
+			"name": "CG14 — Insta-Shield",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/32.png"
+			}
+		},
+		{
+			"name": "CA02 — Eggrobo",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact Creature — Egg",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/33.png"
+			}
+		},
+		{
+			"name": "CW17 — Lightning Shield",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/34.png"
+			}
+		},
+		{
+			"name": "CU17 — Water Shield",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/35.png"
+			}
+		},
+		{
+			"name": "CB18 — Shield",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/36.png"
+			}
+		},
+		{
+			"name": "CR16 — Fire Shield",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/37.png"
+			}
+		},
+		{
+			"name": "1.1 Green Hill",
+			"rarity": "special",
+			"mana_cost": "{G}",
+			"type": "Battle — Zone",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/38.png"
+			}
+		},
+		{
+			"name": "1.2 Marble",
+			"rarity": "special",
+			"mana_cost": "{R}",
+			"type": "Battle — Zone",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/39.png"
+			}
+		},
+		{
+			"name": "1.3 Spring Yard",
+			"rarity": "special",
+			"mana_cost": "{R}",
+			"type": "Battle — Zone",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/40.png"
+			}
+		},
+		{
+			"name": "1.4 Labyrinth",
+			"rarity": "special",
+			"mana_cost": "{U}",
+			"type": "Battle — Zone",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/41.png"
+			}
+		},
+		{
+			"name": "1.5 Star Light",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Battle — Zone",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/42.png"
+			}
+		},
+		{
+			"name": "1.6 Scrap Brain",
+			"rarity": "special",
+			"mana_cost": "{B}",
+			"type": "Battle — Zone",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/43.png"
+			}
+		},
+		{
+			"name": "2.1 Emerald Hill",
+			"rarity": "special",
+			"mana_cost": "{G}",
+			"type": "Battle — Zone",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/44.png"
+			}
+		},
+		{
+			"name": "2.2 Chemical Plant",
+			"rarity": "special",
+			"mana_cost": "{B}",
+			"type": "Battle — Zone",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/45.png"
+			}
+		},
+		{
+			"name": "2.3 Aquatic Ruin",
+			"rarity": "special",
+			"mana_cost": "{U}",
+			"type": "Battle — Zone",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/46.png"
+			}
+		},
+		{
+			"name": "2.4 Casino Night",
+			"rarity": "special",
+			"mana_cost": "{R}",
+			"type": "Battle — Zone",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/47.png"
+			}
+		},
+		{
+			"name": "2.5 Hill Top",
+			"rarity": "special",
+			"mana_cost": "{R}",
+			"type": "Battle — Zone",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/48.png"
+			}
+		},
+		{
+			"name": "2.6 Mystic Cave",
+			"rarity": "special",
+			"mana_cost": "{B}",
+			"type": "Battle — Zone",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/49.png"
+			}
+		},
+		{
+			"name": "2.7 Oil Ocean",
+			"rarity": "special",
+			"mana_cost": "{B}",
+			"type": "Battle — Zone",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/50.png"
+			}
+		},
+		{
+			"name": "2.8 Metropolis",
+			"rarity": "special",
+			"mana_cost": "{R}",
+			"type": "Battle — Zone",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/51.png"
+			}
+		},
+		{
+			"name": "2.9 Sky Chase",
+			"rarity": "special",
+			"mana_cost": "{X}{W}",
+			"type": "Battle — Zone",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/52.png"
+			}
+		},
+		{
+			"name": "2.10 Wing Fortress",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Battle — Zone",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/53.png"
+			}
+		},
+		{
+			"name": "2.11 Death Egg",
+			"rarity": "special",
+			"mana_cost": "{1}",
+			"type": "Battle — Zone",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/54.png"
+			}
+		},
+		{
+			"name": "3.1 Angel Island",
+			"rarity": "special",
+			"mana_cost": "{G}",
+			"type": "Battle — Zone",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/55.png"
+			}
+		},
+		{
+			"name": "3.2 Hydrocity",
+			"rarity": "special",
+			"mana_cost": "{U}",
+			"type": "Battle — Zone",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/56.png"
+			}
+		},
+		{
+			"name": "3.3 Marble Garden",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Battle — Zone",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/57.png"
+			}
+		},
+		{
+			"name": "3.4 Carnival Night",
+			"rarity": "special",
+			"mana_cost": "{U}",
+			"type": "Battle — Zone",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/58.png"
+			}
+		},
+		{
+			"name": "3.5 Ice Cap",
+			"rarity": "special",
+			"mana_cost": "{U}",
+			"type": "Battle — Zone",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/59.png"
+			}
+		},
+		{
+			"name": "3.6 Launch Base",
+			"rarity": "special",
+			"mana_cost": "{U}",
+			"type": "Battle — Zone",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/60.png"
+			}
+		},
+		{
+			"name": "3.7 Mushroom Hill",
+			"rarity": "special",
+			"mana_cost": "{G}",
+			"type": "Battle — Zone",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/61.png"
+			}
+		},
+		{
+			"name": "3.8 Flying Battery",
+			"rarity": "special",
+			"mana_cost": "{B}",
+			"type": "Battle — Zone",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/62.png"
+			}
+		},
+		{
+			"name": "3.9 Sandopolis",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Battle — Zone",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/63.png"
+			}
+		},
+		{
+			"name": "3.10 Lava Reef",
+			"rarity": "special",
+			"mana_cost": "{R}",
+			"type": "Battle — Zone",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/64.png"
+			}
+		},
+		{
+			"name": "3.11 Hidden Palace",
+			"rarity": "special",
+			"mana_cost": "{G}",
+			"type": "Battle — Zone",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/65.png"
+			}
+		},
+		{
+			"name": "3.12 Sky Sanctuary",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Battle — Zone",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/66.png"
+			}
+		},
+		{
+			"name": "3.13 Death Egg",
+			"rarity": "special",
+			"mana_cost": "{1}",
+			"type": "Artifact Battle — Spacecraft Zone",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/67.png"
+			}
+		},
+		{
+			"name": "3.14 The Doomsday",
+			"rarity": "special",
+			"mana_cost": "{X}{B}",
+			"type": "Battle — Zone",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/68.png"
+			}
+		},
+		{
+			"name": "Death Egg Robot",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Legendary Artifact — Vehicle",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/69.png"
+			}
+		},
+		{
+			"name": "Heavy Gunner",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Artifact Creature — Egg Soldier",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/70.png"
+			}
+		},
+		{
+			"name": "Heavy King",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Artifact Creature — Egg Noble",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/71.png"
+			}
+		},
+		{
+			"name": "Heavy Magician",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Legendary Artifact Creature — Egg Wizard",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/72.png"
+			}
+		},
+		{
+			"name": "Heavy Rider",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Legendary Artifact Creature — Egg Scout",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/73.png"
+			}
+		},
+		{
+			"name": "Heavy Shinobi",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Artifact Creature — Egg Ninja",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/74.png"
+			}
+		},
+		{
+			"name": "Jimmy",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Insect Mount",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/75.png"
+			}
+		},
+		{
+			"name": "Metal Sonic",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Legendary Artifact Creature — Hedgehog",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/76.png"
+			}
+		},
+		{
+			"name": "Mighty the Armadillo",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Legendary Creature — Armadillo",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/77.png"
+			}
+		},
+		{
+			"name": "Bark the Polar Bear",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Legendary Creature — Bear Mercenary",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/78.png"
+			}
+		},
+		{
+			"name": "Bean the Dynamite",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Creature — Bird Mercenary",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/79.png"
+			}
+		},
+		{
+			"name": "Vector the Crocodile",
+			"rarity": "rare",
+			"mana_cost": "{X}{B}{G}",
+			"type": "Legendary Creature — Crocodile Detective",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/80.png"
+			}
+		},
+		{
+			"name": "Knuckles the Echidna",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{R}{G}",
+			"type": "Legendary Creature — Echidna Warrior",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/81.png"
+			}
+		},
+		{
+			"name": "Miles Tails Prower",
+			"rarity": "mythic",
+			"mana_cost": "{G}{W}{U}",
+			"type": "Legendary Creature — Fox",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/82.png"
+			}
+		},
+		{
+			"name": "Amy Rose",
+			"rarity": "mythic",
+			"mana_cost": "{U}{B}{R}",
+			"type": "Legendary Creature — Hedgehog",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/83.png"
+			}
+		},
+		{
+			"name": "Sonic the Hedgehog",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{G}{W}",
+			"type": "Legendary Creature — Hedgehog",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/84.png"
+			}
+		},
+		{
+			"name": "Dr. Eggman",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{U}{B}",
+			"type": "Legendary Creature — Human Egg Scientist",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/85.png"
+			}
+		},
+		{
+			"name": "Charmy Bee",
+			"rarity": "rare",
+			"mana_cost": "{R}{W}",
+			"type": "Legendary Creature — Insect",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/86.png"
+			}
+		},
+		{
+			"name": "Espio the Chameleon",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Lizard Ninja",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/87.png"
+			}
+		},
+		{
+			"name": "Trip the Sungazer",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Legendary Creature — Lizard",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/88.png"
+			}
+		},
+		{
+			"name": "Fang the Hunter",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Legendary Creature — Mouse Rogue",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/89.png"
+			}
+		},
+		{
+			"name": "Ray the Flying Squirrel",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Legendary Creature — Squirrel",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/90.png"
+			}
+		},
+		{
+			"name": "Spin Dash",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/91.png"
+			}
+		},
+		{
+			"name": "Super Peel-Out",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/92.png"
+			}
+		},
+		{
+			"name": "Air Bubble",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/93.png"
+			}
+		},
+		{
+			"name": "Drowning",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/94.png"
+			}
+		},
+		{
+			"name": "Propeller Flight",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/95.png"
+			}
+		},
+		{
+			"name": "Star Post",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/96.png"
+			}
+		},
+		{
+			"name": "Special Zone",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Battle — Zone",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://super-ashura.github.io/sets/EGG-files/img/97.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Bark the Polar Bear
+	2 Bean the Dynamite
+	2 Vector the Crocodile
+	1 Knuckles the Echidna
+	1 Miles Tails Prower
+	1 Amy Rose
+	1 Sonic the Hedgehog
+	1 Dr. Eggman
+	2 Charmy Bee
+	2 Espio the Chameleon
+[uncommon(3)]
+	4 Heavy Gunner
+	4 Heavy King
+	4 Heavy Magician
+	4 Heavy Rider
+	4 Heavy Shinobi
+	4 Metal Sonic
+	4 Mighty the Armadillo
+	4 Trip the Sungazer
+	4 Fang the Hunter
+	4 Ray the Flying Squirrel
+[common(6)]
+	8 CA01 — Motobug
+	8 CW01 — Flybot767
+	8 CW02 — Flicky
+	8 CW03 — Sparkle
+	8 CW04 — Slicer
+	8 CW05 — Ball Hog
+	8 CW06 — Balkiry
+	8 CW07 — Clucker
+	8 CW08 — Butterdroid
+	8 CU01 — Crabmeat
+	8 CU02 — Octus
+	8 CU03 — Chopper
+	8 CU04 — Turtloids
+	8 CU05 — Crawl
+	8 CB01 — Mega Chopper
+	8 CB02 — Caterkiller
+	8 CB03 — Batbot
+	8 CB04 — Hyudoro
+	8 CB05 — Madmole
+	8 CB06 — Grounder
+	8 CR01 — Asteron
+	8 CR02 — Gohla
+	8 CR03 — Rock'n
+	8 CR04 — Roller
+	8 CR05 — Blaster
+	8 CR06 — Buggernaut
+	8 CG01 — Newtron (Ambush)
+	8 CG02 — Newtron (Assault)
+	8 CG03 — RhinoBot
+	8 CG04 — Mushmeanie
+	8 CG05 — Bloominator
+	8 CG06 — Coconuts
+	8 CG14 — Insta-Shield
+	8 CA02 — Eggrobo
+	8 CW17 — Lightning Shield
+	8 CU17 — Water Shield
+	8 CB18 — Shield
+	8 CR16 — Fire Shield
+	8 Spin Dash
+	8 Super Peel-Out
+	8 Air Bubble
+	8 Drowning
+	8 Propeller Flight
+	8 Star Post
+[common | masterpiece(1)]
+	8 CA01 — Motobug
+	8 CW01 — Flybot767
+	8 CW02 — Flicky
+	8 CW03 — Sparkle
+	8 CW04 — Slicer
+	8 CW05 — Ball Hog
+	8 CW06 — Balkiry
+	8 CW07 — Clucker
+	8 CW08 — Butterdroid
+	8 CU01 — Crabmeat
+	8 CU02 — Octus
+	8 CU03 — Chopper
+	8 CU04 — Turtloids
+	8 CU05 — Crawl
+	8 CB01 — Mega Chopper
+	8 CB02 — Caterkiller
+	8 CB03 — Batbot
+	8 CB04 — Hyudoro
+	8 CB05 — Madmole
+	8 CB06 — Grounder
+	8 CR01 — Asteron
+	8 CR02 — Gohla
+	8 CR03 — Rock'n
+	8 CR04 — Roller
+	8 CR05 — Blaster
+	8 CR06 — Buggernaut
+	8 CG01 — Newtron (Ambush)
+	8 CG02 — Newtron (Assault)
+	8 CG03 — RhinoBot
+	8 CG04 — Mushmeanie
+	8 CG05 — Bloominator
+	8 CG06 — Coconuts
+	8 CG14 — Insta-Shield
+	8 CA02 — Eggrobo
+	8 CW17 — Lightning Shield
+	8 CU17 — Water Shield
+	8 CB18 — Shield
+	8 CR16 — Fire Shield
+	8 Spin Dash
+	8 Super Peel-Out
+	8 Air Bubble
+	8 Drowning
+	8 Propeller Flight
+	8 Star Post
+[foil(1)]
+	12 CA01 — Motobug
+	12 CW01 — Flybot767
+	12 CW02 — Flicky
+	12 CW03 — Sparkle
+	12 CW04 — Slicer
+	12 CW05 — Ball Hog
+	12 CW06 — Balkiry
+	12 CW07 — Clucker
+	12 CW08 — Butterdroid
+	12 CU01 — Crabmeat
+	12 CU02 — Octus
+	12 CU03 — Chopper
+	12 CU04 — Turtloids
+	12 CU05 — Crawl
+	12 CB01 — Mega Chopper
+	12 CB02 — Caterkiller
+	12 CB03 — Batbot
+	12 CB04 — Hyudoro
+	12 CB05 — Madmole
+	12 CB06 — Grounder
+	12 CR01 — Asteron
+	12 CR02 — Gohla
+	12 CR03 — Rock'n
+	12 CR04 — Roller
+	12 CR05 — Blaster
+	12 CR06 — Buggernaut
+	12 CG01 — Newtron (Ambush)
+	12 CG02 — Newtron (Assault)
+	12 CG03 — RhinoBot
+	12 CG04 — Mushmeanie
+	12 CG05 — Bloominator
+	12 CG06 — Coconuts
+	12 CG14 — Insta-Shield
+	12 CA02 — Eggrobo
+	12 CW17 — Lightning Shield
+	12 CU17 — Water Shield
+	12 CB18 — Shield
+	12 CR16 — Fire Shield
+	6 Heavy Gunner
+	6 Heavy King
+	6 Heavy Magician
+	6 Heavy Rider
+	6 Heavy Shinobi
+	6 Metal Sonic
+	6 Mighty the Armadillo
+	2 Bark the Polar Bear
+	2 Bean the Dynamite
+	2 Vector the Crocodile
+	1 Knuckles the Echidna
+	1 Miles Tails Prower
+	1 Amy Rose
+	1 Sonic the Hedgehog
+	1 Dr. Eggman
+	2 Charmy Bee
+	2 Espio the Chameleon
+	6 Trip the Sungazer
+	6 Fang the Hunter
+	6 Ray the Flying Squirrel
+	12 Spin Dash
+	12 Super Peel-Out
+	12 Air Bubble
+	12 Drowning
+	12 Propeller Flight
+	12 Star Post
+[wildcard(1)]
+	6 CA01 — Motobug
+	6 CW01 — Flybot767
+	6 CW02 — Flicky
+	6 CW03 — Sparkle
+	6 CW04 — Slicer
+	6 CW05 — Ball Hog
+	6 CW06 — Balkiry
+	6 CW07 — Clucker
+	6 CW08 — Butterdroid
+	6 CU01 — Crabmeat
+	6 CU02 — Octus
+	6 CU03 — Chopper
+	6 CU04 — Turtloids
+	6 CU05 — Crawl
+	6 CB01 — Mega Chopper
+	6 CB02 — Caterkiller
+	6 CB03 — Batbot
+	6 CB04 — Hyudoro
+	6 CB05 — Madmole
+	6 CB06 — Grounder
+	6 CR01 — Asteron
+	6 CR02 — Gohla
+	6 CR03 — Rock'n
+	6 CR04 — Roller
+	6 CR05 — Blaster
+	6 CR06 — Buggernaut
+	6 CG01 — Newtron (Ambush)
+	6 CG02 — Newtron (Assault)
+	6 CG03 — RhinoBot
+	6 CG04 — Mushmeanie
+	6 CG05 — Bloominator
+	6 CG06 — Coconuts
+	6 CG14 — Insta-Shield
+	6 CA02 — Eggrobo
+	6 CW17 — Lightning Shield
+	6 CU17 — Water Shield
+	6 CB18 — Shield
+	6 CR16 — Fire Shield
+	15 Heavy Gunner
+	15 Heavy King
+	15 Heavy Magician
+	15 Heavy Rider
+	15 Heavy Shinobi
+	15 Metal Sonic
+	15 Mighty the Armadillo
+	7 Bark the Polar Bear
+	7 Bean the Dynamite
+	7 Vector the Crocodile
+	4 Knuckles the Echidna
+	4 Miles Tails Prower
+	4 Amy Rose
+	4 Sonic the Hedgehog
+	4 Dr. Eggman
+	7 Charmy Bee
+	7 Espio the Chameleon
+	15 Trip the Sungazer
+	15 Fang the Hunter
+	15 Ray the Flying Squirrel
+	6 Spin Dash
+	6 Super Peel-Out
+	6 Air Bubble
+	6 Drowning
+	6 Propeller Flight
+	6 Star Post
