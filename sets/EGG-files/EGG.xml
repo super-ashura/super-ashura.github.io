@@ -12,7 +12,7 @@
 		<card>
 			<name>CA01 — Motobug</name>
 			<text></text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/0.png" num="93">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/0.png" num="92">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -25,10 +25,10 @@
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW01 — Flybot767</name>
+			<name>Flybot767</name>
 			<text>Flying
 A deck can contain any number of cards named Flybot767.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/1.png" num="9">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/1.png" num="8">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -43,9 +43,9 @@ A deck can contain any number of cards named Flybot767.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW02 — Flicky</name>
+			<name>Flicky</name>
 			<text>Press Start! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. You have no max speed.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/2.png" num="10">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/2.png" num="7">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -60,9 +60,9 @@ A deck can contain any number of cards named Flybot767.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW03 — Sparkle</name>
+			<name>Sparkle</name>
 			<text>Whenever combat damage is dealt to a battle you don&apos;t control, put a +1/+1 counter on this creature.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/3.png" num="11">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/3.png" num="16">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -77,10 +77,10 @@ A deck can contain any number of cards named Flybot767.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW04 — Slicer</name>
+			<name>Slicer</name>
 			<text>Press Start! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. You have no max speed.)
 Pay 1 Speed: This creature gains first strike until the end of turn. Activate only as a sorcery.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/4.png" num="12">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/4.png" num="15">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -95,9 +95,9 @@ Pay 1 Speed: This creature gains first strike until the end of turn. Activate on
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW05 — Ball Hog</name>
+			<name>Ball Hog</name>
 			<text>Whenever another artifact enters under your control, gain 1 life.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/5.png" num="13">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/5.png" num="4">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -112,10 +112,10 @@ Pay 1 Speed: This creature gains first strike until the end of turn. Activate on
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW06 — Balkiry</name>
+			<name>Balkiry</name>
 			<text>Flying, first strike
 Press Start! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. You have no max speed.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/6.png" num="14">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/6.png" num="3">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -130,10 +130,10 @@ Press Start! (If you have no speed, it starts at 1. It increases once on each of
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW07 — Clucker</name>
+			<name>Clucker</name>
 			<text>Vigilance
 Whenever a Vehicle crewed by Clucker attacks, untap Clucker.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/7.png" num="15">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/7.png" num="6">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -148,10 +148,10 @@ Whenever a Vehicle crewed by Clucker attacks, untap Clucker.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW08 — Butterdroid</name>
+			<name>Butterdroid</name>
 			<text>Flying
 When Butterdroid enters, surveil 2. If you put an artifact card into your graveyard this way, put that card into your hand. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/8.png" num="16">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/8.png" num="5">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -166,9 +166,9 @@ When Butterdroid enters, surveil 2. If you put an artifact card into your gravey
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU01 — Crabmeat</name>
+			<name>Crabmeat</name>
 			<text>{2}, {T}: Create a Junk token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.&quot;)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/9.png" num="25">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/9.png" num="22">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -183,9 +183,9 @@ When Butterdroid enters, surveil 2. If you put an artifact card into your gravey
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU02 — Octus</name>
+			<name>Octus</name>
 			<text>As long as it&apos;s not your turn, this creature and vehicles crewed by it have flying.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/10.png" num="26">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/10.png" num="29">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -200,9 +200,9 @@ When Butterdroid enters, surveil 2. If you put an artifact card into your gravey
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU03 — Chopper</name>
+			<name>Chopper</name>
 			<text>{T}: Add {U}. This mana can&apos;t be spent to cast a nonartifact spell.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/11.png" num="27">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/11.png" num="21">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -217,9 +217,9 @@ When Butterdroid enters, surveil 2. If you put an artifact card into your gravey
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU04 — Turtloids</name>
+			<name>Turtloids</name>
 			<text>Whenever Turtloids becomes tapped, you may draw a card. Then discard a card unless Turtloids was tapped to crew a vehicle.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/12.png" num="28">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/12.png" num="31">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -234,12 +234,12 @@ When Butterdroid enters, surveil 2. If you put an artifact card into your gravey
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU05 — Crawl</name>
+			<name>Crawl</name>
 			<text>Defender
 Whenever you cast a spell from exile, choose one —
 • Tap target creature.
 • Untap target creature.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/13.png" num="29">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/13.png" num="23">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -254,9 +254,9 @@ Whenever you cast a spell from exile, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CB01 — Mega Chopper</name>
+			<name>Mega Chopper</name>
 			<text>When this creature dies, remove a counter from target permanent.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/14.png" num="39">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/14.png" num="43">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -271,9 +271,9 @@ Whenever you cast a spell from exile, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CB02 — Caterkiller</name>
+			<name>Caterkiller</name>
 			<text>When this creature dies, create a Junk token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.&quot;)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/15.png" num="40">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/15.png" num="34">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -288,10 +288,10 @@ Whenever you cast a spell from exile, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CB03 — Batbot</name>
+			<name>Batbot</name>
 			<text>Flying
 Whenever an opponent attacks a battle you control, that player loses 1 life and you gain 1 life.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/16.png" num="41">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/16.png" num="33">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -306,9 +306,9 @@ Whenever an opponent attacks a battle you control, that player loses 1 life and 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CB04 — Hyudoro</name>
+			<name>Hyudoro</name>
 			<text>{2}{B}: Return this card from your graveyard to the battlefield phased out.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/17.png" num="42">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/17.png" num="41">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -323,9 +323,9 @@ Whenever an opponent attacks a battle you control, that player loses 1 life and 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CB05 — Madmole</name>
+			<name>Madmole</name>
 			<text>{2}{B}: Put a card you own from exile on the bottom of your library. When you do, this creature gets +2/+0 until end of turn.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/18.png" num="43">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/18.png" num="42">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -340,10 +340,10 @@ Whenever an opponent attacks a battle you control, that player loses 1 life and 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CB06 — Grounder</name>
+			<name>Grounder</name>
 			<text>Flash
 Whenever Grounder blocks a creature, that creature&apos;s controller loses speed equal to its power.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/19.png" num="44">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/19.png" num="39">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -358,9 +358,9 @@ Whenever Grounder blocks a creature, that creature&apos;s controller loses speed
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR01 — Asteron</name>
+			<name>Asteron</name>
 			<text>{T}, Sacrifice this creature: It deals 1 damage to any target. Create a Junk token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.&quot;)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/20.png" num="54">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/20.png" num="48">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -375,9 +375,9 @@ Whenever Grounder blocks a creature, that creature&apos;s controller loses speed
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR02 — Gohla</name>
+			<name>Gohla</name>
 			<text>This creature gets +1/+0 and has menace as long as you own a card in exile.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/21.png" num="55">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/21.png" num="53">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -392,10 +392,10 @@ Whenever Grounder blocks a creature, that creature&apos;s controller loses speed
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR03 — Rock&apos;n</name>
+			<name>Rock&apos;n</name>
 			<text>{T}: Add {R}.
 Whenever mana from this creature is spent on a battle spell, untap it. Until your next turn, you can&apos;t activate mana abilities of this creature.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/22.png" num="56">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/22.png" num="59">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -410,11 +410,11 @@ Whenever mana from this creature is spent on a battle spell, untap it. Until you
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR04 — Roller</name>
+			<name>Roller</name>
 			<text>Haste
 This creature attacks each combat if able.
 Press Start! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. You have no max speed.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/23.png" num="57">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/23.png" num="60">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -429,9 +429,9 @@ Press Start! (If you have no speed, it starts at 1. It increases once on each of
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR05 — Blaster</name>
+			<name>Blaster</name>
 			<text>Whenever you cast a spell from exile, put a +1/+1 counter on Blaster.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/24.png" num="58">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/24.png" num="49">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -446,10 +446,10 @@ Press Start! (If you have no speed, it starts at 1. It increases once on each of
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR06 — Buggernaut</name>
+			<name>Buggernaut</name>
 			<text>Flying
 When Buggernaut enters, create a 1/1 colorless Insect artifact creature token with flying.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/25.png" num="59">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/25.png" num="50">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -464,9 +464,9 @@ When Buggernaut enters, create a 1/1 colorless Insect artifact creature token wi
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG01 — Newtron (Ambush)</name>
+			<name>Newtron (Ambush)</name>
 			<text>This creature gets +2/+2 as long as it&apos;s attacking a battle or blocking a creature that&apos;s attacking a battle.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/26.png" num="68">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/26.png" num="73">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -481,10 +481,10 @@ When Buggernaut enters, create a 1/1 colorless Insect artifact creature token wi
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG02 — Newtron (Assault)</name>
+			<name>Newtron (Assault)</name>
 			<text>Deathtouch
 Press Start! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. You have no max speed.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/27.png" num="69">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/27.png" num="74">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -499,10 +499,10 @@ Press Start! (If you have no speed, it starts at 1. It increases once on each of
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG03 — RhinoBot</name>
+			<name>RhinoBot</name>
 			<text>Trample
 When this creature enters, mill four cards. You may put a land or battle card from among the cards milled this way into your hand. If you don&apos;t, put a +1/+1 counter on this creature.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/28.png" num="70">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/28.png" num="75">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -517,7 +517,7 @@ When this creature enters, mill four cards. You may put a land or battle card fr
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG04 — Mushmeanie</name>
+			<name>Mushmeanie</name>
 			<text>Reach
 Mushmeanie has indestructible as long as it has blocked a creature attacking a battle this turn.</text>
 			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/29.png" num="71">EGG</set>
@@ -535,10 +535,10 @@ Mushmeanie has indestructible as long as it has blocked a creature attacking a b
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG05 — Bloominator</name>
+			<name>Bloominator</name>
 			<text>{T}: Add one mana of any color.
 At the beginning of your end step, if a creature you control dealt combat damage to a noncreature permanent this turn, gain 1 speed.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/30.png" num="72">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/30.png" num="64">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -553,9 +553,9 @@ At the beginning of your end step, if a creature you control dealt combat damage
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG06 — Coconuts</name>
+			<name>Coconuts</name>
 			<text>{T}, Pay 3 Speed: Return target permanent card from your graveyard to your hand. Activate only as a sorcery.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/31.png" num="73">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/31.png" num="65">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -570,9 +570,9 @@ At the beginning of your end step, if a creature you control dealt combat damage
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CG14 — Insta-Shield</name>
+			<name>Insta-Shield</name>
 			<text>Target creature you control gains trample and hexproof until end of turn.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/32.png" num="74">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/32.png" num="70">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -589,7 +589,7 @@ At the beginning of your end step, if a creature you control dealt combat damage
 			<name>CA02 — Eggrobo</name>
 			<text>Flying
 You may discard this card from your hand to pay the activation cost of Grandeur abilities of Egg creatures you control.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/33.png" num="94">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/33.png" num="93">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -602,11 +602,11 @@ You may discard this card from your hand to pay the activation cost of Grandeur 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW17 — Lightning Shield</name>
+			<name>Lightning Shield</name>
 			<text>Enchant creature
 Enchanted creature gets +1/+1 and has &quot;During your turn, this creature has flying.&quot;
-Umbra Armor (If enchanted permanent would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/34.png" num="17">EGG</set>
+Umbra Armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/34.png" num="10">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -620,11 +620,11 @@ Umbra Armor (If enchanted permanent would be destroyed, instead remove all damag
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>CU17 — Water Shield</name>
+			<name>Water Shield</name>
 			<text>Enchant creature
 Enchanted creature gets +0/+3 and has Ward {2}.
-Umbra Armor (If enchanted permanent would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/35.png" num="30">EGG</set>
+Umbra Armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/35.png" num="32">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -638,11 +638,11 @@ Umbra Armor (If enchanted permanent would be destroyed, instead remove all damag
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>CB18 — Shield</name>
+			<name>Shield</name>
 			<text>Enchant creature
 When this Aura enters, draw a card.
-Umbra Armor (If enchanted permanent would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/36.png" num="45">EGG</set>
+Umbra Armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/36.png" num="47">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -656,11 +656,11 @@ Umbra Armor (If enchanted permanent would be destroyed, instead remove all damag
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>CR16 — Fire Shield</name>
+			<name>Fire Shield</name>
 			<text>Enchant creature
 Enchanted creature gets +2/+2 and has haste.
-Umbra Armor (If enchanted permanent would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/37.png" num="60">EGG</set>
+Umbra Armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)</text>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/37.png" num="52">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -674,11 +674,11 @@ Umbra Armor (If enchanted permanent would be destroyed, instead remove all damag
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>1.1 Green Hill</name>
+			<name>Green Hill</name>
 			<text>(A Zone&apos;s protector is its controller.)
-Whenever an artifact an opponent controls dies, put a defense counter on 1.1 Green Hill.
+Whenever an artifact an opponent controls dies, put a defense counter on Green Hill.
 4+: Whenever you tap a basic land for mana, add an additional one mana of any color.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/38.png" num="63">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/38.png" num="67">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -693,11 +693,11 @@ Whenever an artifact an opponent controls dies, put a defense counter on 1.1 Gre
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>1.2 Marble</name>
+			<name>Marble</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature or battle is dealt excess damage, put a defense counter on 1.2 Marble.
+Whenever a creature or battle is dealt excess damage, put a defense counter on Marble.
 4+: Damage can&apos;t be prevented. Damage isn&apos;t removed from creatures during cleanup steps.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/39.png" num="48">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/39.png" num="57">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -712,11 +712,11 @@ Whenever a creature or battle is dealt excess damage, put a defense counter on 1
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>1.3 Spring Yard</name>
+			<name>Spring Yard</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature you control becomes blocked, put a defense counter on 1.3 Spring Yard.
+Whenever a creature you control becomes blocked, put a defense counter on Spring Yard.
 4+: Creatures you control have first strike and reach.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/40.png" num="49">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/40.png" num="62">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -731,11 +731,11 @@ Whenever a creature you control becomes blocked, put a defense counter on 1.3 Sp
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>1.4 Labyrinth</name>
+			<name>Labyrinth</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever you cast a spell during an opponent&apos;s turn, put a defense counter on 1.4 Labyrinth.
+Whenever you cast a spell during an opponent&apos;s turn, put a defense counter on Labyrinth.
 4+: If you would draw a card except the first one you draw in each of your draw steps, draw two cards instead.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/41.png" num="19">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/41.png" num="27">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -750,11 +750,11 @@ Whenever you cast a spell during an opponent&apos;s turn, put a defense counter 
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>1.5 Star Light</name>
+			<name>Star Light</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature you control attacks, put a defense counter on 1.5 Star Light.
+Whenever a creature you control attacks, put a defense counter on Star Light.
 4+: During your turn, creatures you control have flying.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/42.png" num="2">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/42.png" num="17">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -769,11 +769,11 @@ Whenever a creature you control attacks, put a defense counter on 1.5 Star Light
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>1.6 Scrap Brain</name>
+			<name>Scrap Brain</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a player discards a card, put a defense counter on 1.6 Scrap Brain.
+Whenever a player discards a card, put a defense counter on Scrap Brain.
 4+: At the beginning of each opponent&apos;s upkeep, if that player has one or fewer cards in hand, they lose 2 life.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/43.png" num="33">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/43.png" num="46">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -788,11 +788,11 @@ Whenever a player discards a card, put a defense counter on 1.6 Scrap Brain.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.1 Emerald Hill</name>
+			<name>Emerald Hill</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a token enters under your control, put a defense counter on 2.1 Emerald Hill.
+Whenever a token enters under your control, put a defense counter on Emerald Hill.
 4+: Creatures you control gain &quot;{T}: Add one mana of any color.&quot;</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/44.png" num="64">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/44.png" num="66">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -807,11 +807,11 @@ Whenever a token enters under your control, put a defense counter on 2.1 Emerald
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.2 Chemical Plant</name>
+			<name>Chemical Plant</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever you gain speed, put a defense counter on 2.2 Chemical Plant.
+Whenever you gain speed, put a defense counter on Chemical Plant.
 4+: At the beginning of your upkeep, put a -1/-1 counter on each creature you don&apos;t control.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/45.png" num="34">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/45.png" num="35">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -826,11 +826,11 @@ Whenever you gain speed, put a defense counter on 2.2 Chemical Plant.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.3 Aquatic Ruin</name>
+			<name>Aquatic Ruin</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature you control blocks, put a defense counter on 2.3 Aquatic Ruin.
+Whenever a creature you control blocks, put a defense counter on Aquatic Ruin.
 4+: Creatures you control have &quot;{U}: This creature gets +1/-1 until end of turn.&quot; and &quot;{U}: This creature gets -1/+1 until end of turn.&quot;</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/46.png" num="20">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/46.png" num="19">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -845,11 +845,11 @@ Whenever a creature you control blocks, put a defense counter on 2.3 Aquatic Rui
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.4 Casino Night</name>
+			<name>Casino Night</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever you spend mana from a treasure, put a defense counter on 2.4 Casino Night.
+Whenever you spend mana from a treasure, put a defense counter on Casino Night.
 4+: You don&apos;t lose unspent mana from treasures as steps and phases end.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/47.png" num="50">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/47.png" num="51">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -864,11 +864,11 @@ Whenever you spend mana from a treasure, put a defense counter on 2.4 Casino Nig
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.5 Hill Top</name>
+			<name>Hill Top</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature is dealt noncombat damage, put a defense counter on 2.5 Hill Top.
+Whenever a creature is dealt noncombat damage, put a defense counter on Hill Top.
 4+: Creatures without flying can&apos;t block.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/48.png" num="51">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/48.png" num="55">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -883,11 +883,11 @@ Whenever a creature is dealt noncombat damage, put a defense counter on 2.5 Hill
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.6 Mystic Cave</name>
+			<name>Mystic Cave</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a permanent card is put into your graveyard from anywhere, put a defense counter on 2.6 Mystic Cave.
-4+: {X}, Remove X defense counters from 2.6 Mystic Cave: Target creature gets -X/-X until end of turn.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/49.png" num="35">EGG</set>
+Whenever a permanent card is put into your graveyard from anywhere, put a defense counter on Mystic Cave.
+4+: {X}, Remove X defense counters from Mystic Cave: Target creature gets -X/-X until end of turn.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/49.png" num="44">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -902,11 +902,11 @@ Whenever a permanent card is put into your graveyard from anywhere, put a defens
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.7 Oil Ocean</name>
+			<name>Oil Ocean</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a player loses speed, put a defense counter on 2.7 Oil Ocean.
+Whenever a player loses speed, put a defense counter on Oil Ocean.
 4+: Opponents cannot have more than 3 speed.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/50.png" num="36">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/50.png" num="45">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -921,11 +921,11 @@ Whenever a player loses speed, put a defense counter on 2.7 Oil Ocean.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.8 Metropolis</name>
+			<name>Metropolis</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a nontoken artifact enters under your control, put a defense counter on 2.8 Metropolis.
-4+: {1}, Sacrifice an artifact: 2.8 Metropolis deals 1 damage to any target.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/51.png" num="52">EGG</set>
+Whenever a nontoken artifact enters under your control, put a defense counter on Metropolis.
+4+: {1}, Sacrifice an artifact: Metropolis deals 1 damage to any target.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/51.png" num="58">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -940,11 +940,11 @@ Whenever a nontoken artifact enters under your control, put a defense counter on
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.9 Sky Chase</name>
+			<name>Sky Chase</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-At the beginning of your end step, remove a defense counter from 2.9 Sky Chase.
-Creatures you control get +X/+X where X is the number of defense counters on 2.9 Sky Chase and have flying.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/52.png" num="3">EGG</set>
+At the beginning of your end step, remove a defense counter from Sky Chase.
+Creatures you control get +X/+X where X is the number of defense counters on Sky Chase and have flying.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/52.png" num="13">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -959,11 +959,11 @@ Creatures you control get +X/+X where X is the number of defense counters on 2.9
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.10 Wing Fortress</name>
+			<name>Wing Fortress</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a permanent enters the battlefield from exile, put a defense counter on 2.10 Wing Fortress
-4+: When 2.10 Wing Fortress gains this ability, if no other card is already exiled by it, exile target nonland permanent until 2.10 Wing Fortress has less than 4 counters on it.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/53.png" num="4">EGG</set>
+Whenever a permanent enters the battlefield from exile, put a defense counter on Wing Fortress
+4+: When Wing Fortress gains this ability, if no other card is already exiled by it, exile target nonland permanent until Wing Fortress has less than 4 counters on it.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/53.png" num="18">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -978,9 +978,9 @@ Whenever a permanent enters the battlefield from exile, put a defense counter on
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>2.11 Death Egg</name>
+			<name>Death Egg</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever an artifact you control dies, put a defense counter on 2.11 Death Egg.
+Whenever an artifact you control dies, put a defense counter on Death Egg.
 4+: {X}, Pay X Life: Create a Death Egg Robot. X can&apos;t be 0. Activate only as a sorcery.</text>
 			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/54.png" num="1">EGG</set>
 			<prop>
@@ -995,11 +995,11 @@ Whenever an artifact you control dies, put a defense counter on 2.11 Death Egg.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.1 Angel Island</name>
+			<name>Angel Island</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a land enters under your control, put a defense counter on 3.1 Angel Island.
+Whenever a land enters under your control, put a defense counter on Angel Island.
 4+: {4}: Look at the top card of your library. If it&apos;s a land card, put it onto the battlefield tapped. Otherwise, draw a card.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/55.png" num="65">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/55.png" num="63">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1014,11 +1014,11 @@ Whenever a land enters under your control, put a defense counter on 3.1 Angel Is
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.2 Hydrocity</name>
+			<name>Hydrocity</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a +1/+1 counter is put on a creature you control, put a defense counter on 3.2 Hydrocity.
+Whenever a +1/+1 counter is put on a creature you control, put a defense counter on Hydrocity.
 4+: Whenever a creature you control deals combat damage to a player, draw a card.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/56.png" num="21">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/56.png" num="25">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1033,11 +1033,11 @@ Whenever a +1/+1 counter is put on a creature you control, put a defense counter
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.3 Marble Garden</name>
+			<name>Marble Garden</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature enters under your control, put a defense counter on 3.3 Marble Garden.
+Whenever a creature enters under your control, put a defense counter on Marble Garden.
 4+: Nonland permanent cards in your graveyard have retrace. (You may cast this card from your graveyard by discarding a land card in addition to paying its other costs.)</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/57.png" num="5">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/57.png" num="11">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1052,11 +1052,11 @@ Whenever a creature enters under your control, put a defense counter on 3.3 Marb
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.4 Carnival Night</name>
+			<name>Carnival Night</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a permanent is returned to a player&apos;s hand, put a defense counter on 3.4 Carnival Night.
+Whenever a permanent is returned to a player&apos;s hand, put a defense counter on Carnival Night.
 4+: You have no maximum hand size. Each opponent&apos;s maximum hand size is 4.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/58.png" num="22">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/58.png" num="20">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1071,11 +1071,11 @@ Whenever a permanent is returned to a player&apos;s hand, put a defense counter 
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.5 Ice Cap</name>
+			<name>Ice Cap</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature an opponent controls becomes tapped, put a defense counter on 3.5 Ice Cap.
+Whenever a creature an opponent controls becomes tapped, put a defense counter on Ice Cap.
 4+: {1}{U}: Put a stun counter on target tapped creature.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/59.png" num="23">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/59.png" num="26">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1090,11 +1090,11 @@ Whenever a creature an opponent controls becomes tapped, put a defense counter o
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.6 Launch Base</name>
+			<name>Launch Base</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Tap an untapped creature you control: Put a defense counter on 3.6 Launch Base. Activate only as a sorcery.
-4+: Vehicles and Spacecraft you control are creatures with power and toughness equal to the defense counters on 3.6 Launch Base in addition to their other types.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/60.png" num="24">EGG</set>
+Tap an untapped creature you control: Put a defense counter on Launch Base. Activate only as a sorcery.
+4+: Vehicles and Spacecraft you control are creatures with power and toughness equal to the defense counters on Launch Base in addition to their other types.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/60.png" num="28">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1109,11 +1109,11 @@ Tap an untapped creature you control: Put a defense counter on 3.6 Launch Base. 
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.7 Mushroom Hill</name>
+			<name>Mushroom Hill</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-{1}{G}: Put a defense counter on 3.7 Mushroom Hill.
+{1}{G}: Put a defense counter on Mushroom Hill.
 4+: Untap all creatures and lands during each player&apos;s untap step.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/61.png" num="66">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/61.png" num="72">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1128,11 +1128,11 @@ Tap an untapped creature you control: Put a defense counter on 3.6 Launch Base. 
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.8 Flying Battery</name>
+			<name>Flying Battery</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature dies, put a defense counter on 3.8 Flying Battery.
-4+: When 3.8 Flying Battery gains this ability, sacrifice it. When you do, each opponent loses life equal to the number of creatures in all graveyards.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/62.png" num="37">EGG</set>
+Whenever a creature dies, put a defense counter on Flying Battery.
+4+: When Flying Battery gains this ability, sacrifice it. When you do, each opponent loses life equal to the number of creatures in all graveyards.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/62.png" num="38">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1147,11 +1147,11 @@ Whenever a creature dies, put a defense counter on 3.8 Flying Battery.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.9 Sandopolis</name>
+			<name>Sandopolis</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a player casts their second spell in a turn, put a defense counter on 3.9 Sandopolis.
+Whenever a player casts their second spell in a turn, put a defense counter on Sandopolis.
 4+: You may cast creature spells with mana value 3 or less from your graveyard. If you cast a spell this way, that creature enters with a finality counter on it and is a Spirit in addition to its other types.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/63.png" num="6">EGG</set>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/63.png" num="12">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1166,11 +1166,11 @@ Whenever a player casts their second spell in a turn, put a defense counter on 3
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.10 Lava Reef</name>
+			<name>Lava Reef</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a player casts a spell from anywhere other than their hand, put a defense counter on 3.10 Lava Reef.
-4+: Whenever a creature attacks, 3.10 Lava Reef deals 2 damage to that creature.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/64.png" num="53">EGG</set>
+Whenever a player casts a spell from anywhere other than their hand, put a defense counter on Lava Reef.
+4+: Whenever a creature attacks, Lava Reef deals 2 damage to that creature.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/64.png" num="56">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1185,11 +1185,11 @@ Whenever a player casts a spell from anywhere other than their hand, put a defen
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.11 Hidden Palace</name>
+			<name>Hidden Palace</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever an artifact enters under an opponent&apos;s control, put a defense counter on 3.11 Hidden Palace.
-4+: When 3.11 Hidden Palace gains this ability, gain control of target artifact.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/65.png" num="67">EGG</set>
+Whenever an artifact enters under an opponent&apos;s control, put a defense counter on Hidden Palace.
+4+: When Hidden Palace gains this ability, gain control of target artifact.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/65.png" num="69">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1204,11 +1204,11 @@ Whenever an artifact enters under an opponent&apos;s control, put a defense coun
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.12 Sky Sanctuary</name>
+			<name>Sky Sanctuary</name>
 			<text>(A Zone&apos;s Protector is its controller.)
-Whenever a creature an opponent controls attacks, put a defense counter on 3.12 Sky Sanctuary.
-4+: Sacrifice 3.12 Sky Sanctuary: Search your library for a Zone card and put it onto the battlefield. When you do, put 3.12 Sky Sanctuary&apos;s counter on it. Activate only as a sorcery.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/66.png" num="7">EGG</set>
+Whenever a creature an opponent controls attacks, put a defense counter on Sky Sanctuary.
+4+: Sacrifice Sky Sanctuary: Search your library for a Zone card and put it onto the battlefield. When you do, put Sky Sanctuary&apos;s counter on it. Activate only as a sorcery.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/66.png" num="14">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1223,12 +1223,12 @@ Whenever a creature an opponent controls attacks, put a defense counter on 3.12 
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.13 Death Egg</name>
+			<name>Death Egg (Launched)</name>
 			<text>(A Zone&apos;s Protector is its controller.)
 Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.) (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
-Whenever a charge counter is put on 3.13 Death Egg, put a defense counter on it.
-4+: Flying, 3.13 Death Egg&apos;s power and toughness are each equal to the number of charge counters on it. 3.13 Death Egg may attack and block as though it weren&apos;t a battle.</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/67.png" num="92">EGG</set>
+Whenever a charge counter is put on Death Egg (Launched), put a defense counter on it.
+4+: Flying, Death Egg (Launched)&apos;s power and toughness are each equal to the number of charge counters on it. Death Egg (Launched) may attack and block as though it weren&apos;t a battle.</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/67.png" num="94">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1241,13 +1241,13 @@ Whenever a charge counter is put on 3.13 Death Egg, put a defense counter on it.
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>3.14 The Doomsday</name>
+			<name>The Doomsday</name>
 			<text>(A Zone&apos;s Protector is its controller.)
 Hexproof
-At the beginning of your end step, remove a defense counter from 3.14 The Doomsday and sacrifice an artifact. If you can&apos;t, sacrifice 3.14 The Doomsday.
+At the beginning of your end step, remove a defense counter from The Doomsday and sacrifice an artifact. If you can&apos;t, sacrifice The Doomsday.
 You can&apos;t lose the game and your opponents can&apos;t win the game.
-When 3.14 The Doomsday leaves the battlefield, you lose the game</text>
-			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/68.png" num="38">EGG</set>
+When The Doomsday leaves the battlefield, you lose the game</text>
+			<set rarity="special" picurl="https://super-ashura.github.io/sets/EGG-files/img/68.png" num="36">EGG</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1284,7 +1284,7 @@ Remove a defense counter from a Battle you control: Choose one —
 		<card>
 			<name>Heavy Gunner</name>
 			<text>Grandeur — Discard another card named Heavy Gunner:</text>
-			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/70.png" num="61">EGG</set>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/70.png" num="54">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1301,7 +1301,7 @@ Remove a defense counter from a Battle you control: Choose one —
 		<card>
 			<name>Heavy King</name>
 			<text>Grandeur — Discard another card named Heavy King:</text>
-			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/71.png" num="18">EGG</set>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/71.png" num="9">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1318,7 +1318,7 @@ Remove a defense counter from a Battle you control: Choose one —
 		<card>
 			<name>Heavy Magician</name>
 			<text>Grandeur — Discard another card named Heavy Magician:</text>
-			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/72.png" num="31">EGG</set>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/72.png" num="24">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1336,7 +1336,7 @@ Remove a defense counter from a Battle you control: Choose one —
 			<name>Heavy Rider</name>
 			<text>When Heavy Rider enters, create a Jimmy token.
 Grandeur — Discard another card named Heavy Rider: Target creature gets hexproof and indestructible until end of turn.</text>
-			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/73.png" num="75">EGG</set>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/73.png" num="68">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1353,7 +1353,7 @@ Grandeur — Discard another card named Heavy Rider: Target creature gets hexpro
 		<card>
 			<name>Heavy Shinobi</name>
 			<text>Grandeur — Discard another card named Heavy Shinobi:</text>
-			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/74.png" num="47">EGG</set>
+			<set rarity="uncommon" picurl="https://super-ashura.github.io/sets/EGG-files/img/74.png" num="40">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1670,7 +1670,7 @@ Max Speed — {1}{WU}: Untap Ray the Flying Squirrel.</text>
 • Spin Dash deals 3 damage to target creature or battle.
 • Destroy target artifact.
 • Gain 3 Speed.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/91.png" num="62">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/91.png" num="61">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1703,7 +1703,7 @@ Max Speed — {1}{WU}: Untap Ray the Flying Squirrel.</text>
 			<name>Air Bubble</name>
 			<text>As an additional cost to cast this spell, remove a counter from a permanent you control.
 Untap target permanent. Scry 1.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/93.png" num="8">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/93.png" num="2">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1721,7 +1721,7 @@ Untap target permanent. Scry 1.</text>
 			<text>Choose one —
 • Destroy target permanent if it has five or more counters on it.
 • Put a stun counter on target creature. That creature&apos;s controller loses 3 speed and mills 3 cards.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/94.png" num="46">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/94.png" num="37">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1738,7 +1738,7 @@ Untap target permanent. Scry 1.</text>
 			<name>Propeller Flight</name>
 			<text>As an additional cost to cast this spell, tap a creature with flying you control.
 Until end of turn, target creature gets +X/+0 where X is the tapped creature&apos;s power and gains flying.</text>
-			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/95.png" num="32">EGG</set>
+			<set rarity="common" picurl="https://super-ashura.github.io/sets/EGG-files/img/95.png" num="30">EGG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

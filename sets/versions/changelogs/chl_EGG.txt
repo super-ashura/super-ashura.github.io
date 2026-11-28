@@ -1,4 +1,144 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Flybot767 added.
+Flicky added.
+Sparkle added.
+Slicer added.
+Ball Hog added.
+Balkiry added.
+Clucker added.
+Butterdroid added.
+Crabmeat added.
+Octus added.
+Chopper added.
+Turtloids added.
+Crawl added.
+Mega Chopper added.
+Caterkiller added.
+Batbot added.
+Hyudoro added.
+Madmole added.
+Grounder added.
+Asteron added.
+Gohla added.
+Rock'n added.
+Roller added.
+Blaster added.
+Buggernaut added.
+Newtron (Ambush) added.
+Newtron (Assault) added.
+RhinoBot added.
+Mushmeanie added.
+Bloominator added.
+Coconuts added.
+Insta-Shield added.
+Lightning Shield added.
+Water Shield added.
+Shield added.
+Fire Shield added.
+Green Hill added.
+Marble added.
+Spring Yard added.
+Labyrinth added.
+Star Light added.
+Scrap Brain added.
+Emerald Hill added.
+Chemical Plant added.
+Aquatic Ruin added.
+Casino Night added.
+Hill Top added.
+Mystic Cave added.
+Oil Ocean added.
+Metropolis added.
+Sky Chase added.
+Wing Fortress added.
+Death Egg added.
+Angel Island added.
+Hydrocity added.
+Marble Garden added.
+Carnival Night added.
+Ice Cap added.
+Launch Base added.
+Mushroom Hill added.
+Flying Battery added.
+Sandopolis added.
+Lava Reef added.
+Hidden Palace added.
+Sky Sanctuary added.
+Death Egg (Launched) added.
+The Doomsday added.
+
+CW01 — Flybot767 removed.
+CW02 — Flicky removed.
+CW03 — Sparkle removed.
+CW04 — Slicer removed.
+CW05 — Ball Hog removed.
+CW06 — Balkiry removed.
+CW07 — Clucker removed.
+CW08 — Butterdroid removed.
+CU01 — Crabmeat removed.
+CU02 — Octus removed.
+CU03 — Chopper removed.
+CU04 — Turtloids removed.
+CU05 — Crawl removed.
+CB01 — Mega Chopper removed.
+CB02 — Caterkiller removed.
+CB03 — Batbot removed.
+CB04 — Hyudoro removed.
+CB05 — Madmole removed.
+CB06 — Grounder removed.
+CR01 — Asteron removed.
+CR02 — Gohla removed.
+CR03 — Rock'n removed.
+CR04 — Roller removed.
+CR05 — Blaster removed.
+CR06 — Buggernaut removed.
+CG01 — Newtron (Ambush) removed.
+CG02 — Newtron (Assault) removed.
+CG03 — RhinoBot removed.
+CG04 — Mushmeanie removed.
+CG05 — Bloominator removed.
+CG06 — Coconuts removed.
+CG14 — Insta-Shield removed.
+CW17 — Lightning Shield removed.
+CU17 — Water Shield removed.
+CB18 — Shield removed.
+CR16 — Fire Shield removed.
+1.1 Green Hill removed.
+1.2 Marble removed.
+1.3 Spring Yard removed.
+1.4 Labyrinth removed.
+1.5 Star Light removed.
+1.6 Scrap Brain removed.
+2.1 Emerald Hill removed.
+2.2 Chemical Plant removed.
+2.3 Aquatic Ruin removed.
+2.4 Casino Night removed.
+2.5 Hill Top removed.
+2.6 Mystic Cave removed.
+2.7 Oil Ocean removed.
+2.8 Metropolis removed.
+2.9 Sky Chase removed.
+2.10 Wing Fortress removed.
+2.11 Death Egg removed.
+3.1 Angel Island removed.
+3.2 Hydrocity removed.
+3.3 Marble Garden removed.
+3.4 Carnival Night removed.
+3.5 Ice Cap removed.
+3.6 Launch Base removed.
+3.7 Mushroom Hill removed.
+3.8 Flying Battery removed.
+3.9 Sandopolis removed.
+3.10 Lava Reef removed.
+3.11 Hidden Palace removed.
+3.12 Sky Sanctuary removed.
+3.13 Death Egg removed.
+3.14 The Doomsday removed.
+
+
+VERSION 2 CHANGELOG
 ====================
 
 
