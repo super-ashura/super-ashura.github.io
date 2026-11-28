@@ -1,7 +1,7 @@
 ﻿[
     {
         "card_name": "Heavy King",
-        "number": 11,
+        "number": 18,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -9,7 +9,7 @@
     },
     {
         "card_name": "Heavy Magician",
-        "number": 18,
+        "number": 31,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -17,7 +17,7 @@
     },
     {
         "card_name": "Heavy Shinobi",
-        "number": 28,
+        "number": 47,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -25,7 +25,7 @@
     },
     {
         "card_name": "Heavy Gunner",
-        "number": 36,
+        "number": 61,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -33,7 +33,7 @@
     },
     {
         "card_name": "Heavy Rider",
-        "number": 45,
+        "number": 75,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -41,7 +41,7 @@
     },
     {
         "card_name": "Air Bubble",
-        "number": 1,
+        "number": 8,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -49,7 +49,7 @@
     },
     {
         "card_name": "CU01 \u2014 Crabmeat",
-        "number": 12,
+        "number": 25,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -57,7 +57,7 @@
     },
     {
         "card_name": "CB01 \u2014 Mega Chopper",
-        "number": 20,
+        "number": 39,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -65,7 +65,7 @@
     },
     {
         "card_name": "CR01 \u2014 Asteron",
-        "number": 29,
+        "number": 54,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -73,7 +73,7 @@
     },
     {
         "card_name": "CG01 \u2014 Newtron (Ambush)",
-        "number": 38,
+        "number": 68,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -81,7 +81,7 @@
     },
     {
         "card_name": "CW01 \u2014 Flybot767",
-        "number": 2,
+        "number": 9,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -89,7 +89,7 @@
     },
     {
         "card_name": "CU02 \u2014 Octus",
-        "number": 13,
+        "number": 26,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -97,7 +97,7 @@
     },
     {
         "card_name": "CB02 \u2014 Caterkiller",
-        "number": 21,
+        "number": 40,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -105,7 +105,7 @@
     },
     {
         "card_name": "CR02 \u2014 Gohla",
-        "number": 30,
+        "number": 55,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -113,7 +113,7 @@
     },
     {
         "card_name": "CG02 \u2014 Newtron (Assault)",
-        "number": 39,
+        "number": 69,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -121,7 +121,7 @@
     },
     {
         "card_name": "CW02 \u2014 Flicky",
-        "number": 3,
+        "number": 10,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -129,7 +129,7 @@
     },
     {
         "card_name": "CU03 \u2014 Chopper",
-        "number": 14,
+        "number": 27,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -137,7 +137,7 @@
     },
     {
         "card_name": "CB03 \u2014 Batbot",
-        "number": 22,
+        "number": 41,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -145,7 +145,7 @@
     },
     {
         "card_name": "CR03 \u2014 Rock'n",
-        "number": 31,
+        "number": 56,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -153,7 +153,7 @@
     },
     {
         "card_name": "CG03 \u2014 RhinoBot",
-        "number": 40,
+        "number": 70,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -161,7 +161,7 @@
     },
     {
         "card_name": "CW03 \u2014 Sparkle",
-        "number": 4,
+        "number": 11,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -169,7 +169,7 @@
     },
     {
         "card_name": "CU04 \u2014 Turtloids",
-        "number": 15,
+        "number": 28,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -177,7 +177,7 @@
     },
     {
         "card_name": "CB04 \u2014 Hyudoro",
-        "number": 23,
+        "number": 42,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -185,7 +185,7 @@
     },
     {
         "card_name": "CR04 \u2014 Roller",
-        "number": 32,
+        "number": 57,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -193,7 +193,7 @@
     },
     {
         "card_name": "CG04 \u2014 Mushmeanie",
-        "number": 41,
+        "number": 71,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -201,7 +201,7 @@
     },
     {
         "card_name": "CW04 \u2014 Slicer",
-        "number": 5,
+        "number": 12,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -209,7 +209,7 @@
     },
     {
         "card_name": "CU05 \u2014 Crawl",
-        "number": 16,
+        "number": 29,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -217,7 +217,7 @@
     },
     {
         "card_name": "CB05 \u2014 Madmole",
-        "number": 24,
+        "number": 43,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -225,7 +225,7 @@
     },
     {
         "card_name": "CR05 \u2014 Blaster",
-        "number": 33,
+        "number": 58,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -233,7 +233,7 @@
     },
     {
         "card_name": "CG05 \u2014 Bloominator",
-        "number": 42,
+        "number": 72,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -241,7 +241,7 @@
     },
     {
         "card_name": "CW05 \u2014 Ball Hog",
-        "number": 6,
+        "number": 13,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -249,7 +249,7 @@
     },
     {
         "card_name": "CU17 \u2014 Water Shield",
-        "number": 17,
+        "number": 30,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -257,7 +257,7 @@
     },
     {
         "card_name": "CB06 \u2014 Grounder",
-        "number": 25,
+        "number": 44,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -265,7 +265,7 @@
     },
     {
         "card_name": "CR06 \u2014 Buggernaut",
-        "number": 34,
+        "number": 59,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -273,7 +273,7 @@
     },
     {
         "card_name": "CG06 \u2014 Coconuts",
-        "number": 43,
+        "number": 73,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -281,7 +281,7 @@
     },
     {
         "card_name": "CW06 \u2014 Balkiry",
-        "number": 7,
+        "number": 14,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -289,7 +289,7 @@
     },
     {
         "card_name": "Propeller Flight",
-        "number": 19,
+        "number": 32,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -297,7 +297,7 @@
     },
     {
         "card_name": "CB18 \u2014 Shield",
-        "number": 26,
+        "number": 45,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -305,7 +305,7 @@
     },
     {
         "card_name": "CR16 \u2014 Fire Shield",
-        "number": 35,
+        "number": 60,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -313,7 +313,7 @@
     },
     {
         "card_name": "CG14 \u2014 Insta-Shield",
-        "number": 44,
+        "number": 74,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -321,7 +321,7 @@
     },
     {
         "card_name": "CW07 \u2014 Clucker",
-        "number": 8,
+        "number": 15,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -329,7 +329,7 @@
     },
     {
         "card_name": "1.4 Labyrinth",
-        "number": 72,
+        "number": 19,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -337,7 +337,7 @@
     },
     {
         "card_name": "Drowning",
-        "number": 27,
+        "number": 46,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -345,7 +345,7 @@
     },
     {
         "card_name": "Spin Dash",
-        "number": 37,
+        "number": 62,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -353,7 +353,7 @@
     },
     {
         "card_name": "Super Peel-Out",
-        "number": 46,
+        "number": 76,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -361,7 +361,7 @@
     },
     {
         "card_name": "CW08 \u2014 Butterdroid",
-        "number": 9,
+        "number": 16,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -369,7 +369,7 @@
     },
     {
         "card_name": "2.3 Aquatic Ruin",
-        "number": 73,
+        "number": 20,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -377,7 +377,7 @@
     },
     {
         "card_name": "1.6 Scrap Brain",
-        "number": 78,
+        "number": 33,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -385,7 +385,7 @@
     },
     {
         "card_name": "1.2 Marble",
-        "number": 84,
+        "number": 48,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -393,15 +393,15 @@
     },
     {
         "card_name": "1.1 Green Hill",
-        "number": 90,
-        "shape": "normal split",
+        "number": 63,
+        "shape": "battle split",
         "set": "EGG",
         "rotated": true,
         "position": "38"
     },
     {
         "card_name": "CW17 \u2014 Lightning Shield",
-        "number": 10,
+        "number": 17,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -409,7 +409,7 @@
     },
     {
         "card_name": "3.2 Hydrocity",
-        "number": 74,
+        "number": 21,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -417,7 +417,7 @@
     },
     {
         "card_name": "2.2 Chemical Plant",
-        "number": 79,
+        "number": 34,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -425,7 +425,7 @@
     },
     {
         "card_name": "1.3 Spring Yard",
-        "number": 85,
+        "number": 49,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -433,7 +433,7 @@
     },
     {
         "card_name": "2.1 Emerald Hill",
-        "number": 91,
+        "number": 64,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -441,7 +441,7 @@
     },
     {
         "card_name": "1.5 Star Light",
-        "number": 66,
+        "number": 2,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -449,7 +449,7 @@
     },
     {
         "card_name": "3.4 Carnival Night",
-        "number": 75,
+        "number": 22,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -457,7 +457,7 @@
     },
     {
         "card_name": "2.6 Mystic Cave",
-        "number": 80,
+        "number": 35,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -465,7 +465,7 @@
     },
     {
         "card_name": "2.4 Casino Night",
-        "number": 86,
+        "number": 50,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -473,7 +473,7 @@
     },
     {
         "card_name": "3.1 Angel Island",
-        "number": 92,
+        "number": 65,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -481,7 +481,7 @@
     },
     {
         "card_name": "2.9 Sky Chase",
-        "number": 67,
+        "number": 3,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -489,7 +489,7 @@
     },
     {
         "card_name": "3.5 Ice Cap",
-        "number": 76,
+        "number": 23,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -497,7 +497,7 @@
     },
     {
         "card_name": "2.7 Oil Ocean",
-        "number": 81,
+        "number": 36,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -505,7 +505,7 @@
     },
     {
         "card_name": "2.5 Hill Top",
-        "number": 87,
+        "number": 51,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -513,7 +513,7 @@
     },
     {
         "card_name": "3.7 Mushroom Hill",
-        "number": 93,
+        "number": 66,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -521,7 +521,7 @@
     },
     {
         "card_name": "2.10 Wing Fortress",
-        "number": 68,
+        "number": 4,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -529,7 +529,7 @@
     },
     {
         "card_name": "3.6 Launch Base",
-        "number": 77,
+        "number": 24,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -537,7 +537,7 @@
     },
     {
         "card_name": "3.8 Flying Battery",
-        "number": 82,
+        "number": 37,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -545,7 +545,7 @@
     },
     {
         "card_name": "2.8 Metropolis",
-        "number": 88,
+        "number": 52,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -553,7 +553,7 @@
     },
     {
         "card_name": "3.11 Hidden Palace",
-        "number": 94,
+        "number": 67,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -561,7 +561,7 @@
     },
     {
         "card_name": "3.3 Marble Garden",
-        "number": 69,
+        "number": 5,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -572,7 +572,7 @@
     },
     {
         "card_name": "3.14 The Doomsday",
-        "number": 83,
+        "number": 38,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -580,7 +580,7 @@
     },
     {
         "card_name": "3.10 Lava Reef",
-        "number": 89,
+        "number": 53,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -591,7 +591,7 @@
     },
     {
         "card_name": "3.9 Sandopolis",
-        "number": 70,
+        "number": 6,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -611,7 +611,7 @@
     },
     {
         "card_name": "3.12 Sky Sanctuary",
-        "number": 71,
+        "number": 7,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -644,7 +644,7 @@
     "a->gold",
     {
         "card_name": "Ray the Flying Squirrel",
-        "number": 58,
+        "number": 88,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -652,7 +652,7 @@
     },
     {
         "card_name": "Metal Sonic",
-        "number": 55,
+        "number": 85,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -660,7 +660,7 @@
     },
     {
         "card_name": "Fang the Hunter",
-        "number": 53,
+        "number": 83,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -668,7 +668,7 @@
     },
     {
         "card_name": "Mighty the Armadillo",
-        "number": 56,
+        "number": 86,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -676,7 +676,7 @@
     },
     {
         "card_name": "Trip the Sungazer",
-        "number": 60,
+        "number": 90,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -699,7 +699,7 @@
     },
     {
         "card_name": "Bark the Polar Bear",
-        "number": 48,
+        "number": 78,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -707,7 +707,7 @@
     },
     {
         "card_name": "Bean the Dynamite",
-        "number": 49,
+        "number": 79,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -715,7 +715,7 @@
     },
     {
         "card_name": "Vector the Crocodile",
-        "number": 61,
+        "number": 91,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -723,7 +723,7 @@
     },
     {
         "card_name": "Charmy Bee",
-        "number": 50,
+        "number": 80,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -731,7 +731,7 @@
     },
     {
         "card_name": "Espio the Chameleon",
-        "number": 52,
+        "number": 82,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -754,7 +754,7 @@
     },
     {
         "card_name": "Amy Rose",
-        "number": 47,
+        "number": 77,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -762,7 +762,7 @@
     },
     {
         "card_name": "Dr. Eggman",
-        "number": 51,
+        "number": 81,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -770,7 +770,7 @@
     },
     {
         "card_name": "Knuckles the Echidna",
-        "number": 54,
+        "number": 84,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -778,7 +778,7 @@
     },
     {
         "card_name": "Miles Tails Prower",
-        "number": 57,
+        "number": 87,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -786,7 +786,7 @@
     },
     {
         "card_name": "Sonic the Hedgehog",
-        "number": 59,
+        "number": 89,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -807,7 +807,7 @@
     "a->colorless",
     {
         "card_name": "CA01 \u2014 Motobug",
-        "number": 62,
+        "number": 93,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -815,7 +815,7 @@
     },
     {
         "card_name": "CA02 \u2014 Eggrobo",
-        "number": 63,
+        "number": 94,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -823,7 +823,7 @@
     },
     {
         "card_name": "Star Post",
-        "number": 64,
+        "number": 95,
         "shape": "normal",
         "set": "EGG",
         "rotated": false,
@@ -831,7 +831,7 @@
     },
     {
         "card_name": "2.11 Death Egg",
-        "number": 65,
+        "number": 1,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
@@ -839,7 +839,7 @@
     },
     {
         "card_name": "3.13 Death Egg",
-        "number": 95,
+        "number": 92,
         "shape": "battle split",
         "set": "EGG",
         "rotated": true,
